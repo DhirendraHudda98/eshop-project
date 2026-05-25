@@ -1,0 +1,221 @@
+version: '3.8'
+
+# EShop Consolidate Architecture - Production Docker Compose
+# Designed & Tuned for AWS Free Tier (1GB RAM + 2GB SWAP)
+# Public entry: Nginx on port 80 -> API Gateway
+# Internal services stay on the Docker network only
+# Run: docker-compose -f docker-compose.prod.yml up -d --build
+
+services:
+  # ─── Redis Caching Service (Zero-Config, low RAM) ──────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: redis-cache
+    restart: always
+    deploy:
+      resources:
+        limits:
+          memory: 40M
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - eshop-network
+
+  # ─── Auth + User Merged Service ─────────────────────────────────────────────
+  auth-user-service:
+    build:
+      context: .
+      dockerfile: merged-services/auth-user-service/Dockerfile
+    container_name: auth-user-service
+    restart: always
+    environment:
+      PORT: 3001
+      MONGO_URI: ${MONGO_URI}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      NODE_OPTIONS: --max-old-space-size=256
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:-changeme_in_production_refresh_please}
+      JWT_EXPIRES_IN: 15m
+      JWT_REFRESH_EXPIRES_IN: 7d
+      NOTIFICATION_SERVICE_URL: http://notification-service:3006
+      NODE_ENV: production
+    deploy:
+      resources:
+        limits:
+          memory: 160M
+    depends_on:
+      - redis
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - eshop-network
+
+  # ─── Product + Cart + Inventory + Recommendation Merged Service ──────────────
+  product-cart-service:
+    build:
+      context: .
+      dockerfile: merged-services/product-cart-service/Dockerfile
+    container_name: product-cart-service
+    restart: always
+    environment:
+      PORT: 3002
+      MONGO_URI: ${MONGO_URI}
+      NODE_OPTIONS: --max-old-space-size=256
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      S3_BUCKET_NAME: ${S3_BUCKET_NAME:-}
+      NODE_ENV: production
+    deploy:
+      resources:
+        limits:
+          memory: 180M
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - eshop-network
+
+  # ─── Order + Payment Merged Service ──────────────────────────────────────────
+  order-payment-service:
+    build:
+      context: .
+      dockerfile: merged-services/order-payment-service/Dockerfile
+    container_name: order-payment-service
+    restart: always
+    environment:
+      PORT: 3004
+      MONGO_URI: ${MONGO_URI}
+      NODE_OPTIONS: --max-old-space-size=256
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      PRODUCT_SERVICE_URL: http://product-cart-service:3002
+      CART_SERVICE_URL: http://product-cart-service:3002
+      NOTIFICATION_SERVICE_URL: http://notification-service:3006
+      ORDER_SERVICE_URL: http://order-payment-service:3004
+      NODE_ENV: production
+    deploy:
+      resources:
+        limits:
+          memory: 180M
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - eshop-network
+
+  # ─── Notification Service ──────────────────────────────────────────────────
+  notification-service:
+    build:
+      context: .
+      dockerfile: notification-service/Dockerfile
+    container_name: notification-service
+    restart: always
+    environment:
+      PORT: 3006
+      MONGO_URI: ${MONGO_URI}
+      NODE_OPTIONS: --max-old-space-size=192
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      SMTP_HOST: ${SMTP_HOST:-smtp.ethereal.email}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+      NODE_ENV: production
+    deploy:
+      resources:
+        limits:
+          memory: 150M
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - eshop-network
+
+  # ─── API Gateway (Perimeter Entry Routing proxy) ───────────────────────────
+  api-gateway:
+    build:
+      context: .
+      dockerfile: api-gateway/Dockerfile
+    container_name: api-gateway
+    restart: always
+    environment:
+      PORT: 3000
+      NODE_ENV: production
+      NODE_OPTIONS: --max-old-space-size=256
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      AUTH_SERVICE_URL: http://auth-user-service:3001
+      USER_SERVICE_URL: http://auth-user-service:3001
+      PRODUCT_SERVICE_URL: http://product-cart-service:3002
+      CART_SERVICE_URL: http://product-cart-service:3002
+      ORDER_SERVICE_URL: http://order-payment-service:3004
+      PAYMENT_SERVICE_URL: http://order-payment-service:3004
+      NOTIFICATION_SERVICE_URL: http://notification-service:3006
+      INVENTORY_SERVICE_URL: http://product-cart-service:3002
+      RECOMMENDATION_SERVICE_URL: http://product-cart-service:3002
+      RATE_LIMIT_WINDOW_MS: 900000
+      RATE_LIMIT_MAX: 500
+    deploy:
+      resources:
+        limits:
+          memory: 120M
+    depends_on:
+      - auth-user-service
+      - product-cart-service
+      - order-payment-service
+      - notification-service
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      eshop-network:
+        aliases:
+          - gateway
+
+  # ─── Nginx Reverse Proxy (Public Entry) ─────────────────────────────────────
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: eshop-nginx
+    restart: always
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - api-gateway
+    deploy:
+      resources:
+        limits:
+          memory: 32M
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - eshop-network
+
+# ─── Unified Network ──────────────────────────────────────────────────────────
+networks:
+  eshop-network:
+    driver: bridge

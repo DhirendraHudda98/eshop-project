@@ -1,0 +1,296 @@
+version: '3.8'
+
+# EShop Microservices - Docker Compose
+# Starts all services + MongoDB instances
+# Run: docker-compose up --build
+
+services:
+  # ─── MongoDB instances (one per service) ────────────────────────────────────
+  mongo-users:
+    image: mongo:7
+    container_name: mongo-users
+    restart: unless-stopped
+    volumes:
+      - mongo-users-data:/data/db
+    networks:
+      - eshop-network
+
+  mongo-products:
+    image: mongo:7
+    container_name: mongo-products
+    restart: unless-stopped
+    volumes:
+      - mongo-products-data:/data/db
+    networks:
+      - eshop-network
+
+  mongo-cart:
+    image: mongo:7
+    container_name: mongo-cart
+    restart: unless-stopped
+    volumes:
+      - mongo-cart-data:/data/db
+    networks:
+      - eshop-network
+
+  mongo-orders:
+    image: mongo:7
+    container_name: mongo-orders
+    restart: unless-stopped
+    volumes:
+      - mongo-orders-data:/data/db
+    networks:
+      - eshop-network
+
+  mongo-payments:
+    image: mongo:7
+    container_name: mongo-payments
+    restart: unless-stopped
+    volumes:
+      - mongo-payments-data:/data/db
+    networks:
+      - eshop-network
+
+  mongo-notifications:
+    image: mongo:7
+    container_name: mongo-notifications
+    restart: unless-stopped
+    volumes:
+      - mongo-notifications-data:/data/db
+    networks:
+      - eshop-network
+
+  # ─── Microservices ───────────────────────────────────────────────────────────
+  user-service:
+    build: ./user-service
+    container_name: user-service
+    restart: unless-stopped
+    environment:
+      PORT: 3001
+      MONGO_URI: mongodb://mongo-users:27017/users_db
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      JWT_EXPIRES_IN: 7d
+      NODE_ENV: ${NODE_ENV:-production}
+    ports:
+      - "3001:3001"
+    depends_on:
+      - mongo-users
+    networks:
+      - eshop-network
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  product-service:
+    build: ./product-service
+    container_name: product-service
+    restart: unless-stopped
+    environment:
+      PORT: 3002
+      MONGO_URI: mongodb://mongo-products:27017/products_db
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      NODE_ENV: ${NODE_ENV:-production}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      S3_BUCKET_NAME: ${S3_BUCKET_NAME:-}
+    ports:
+      - "3002:3002"
+    depends_on:
+      - mongo-products
+    networks:
+      - eshop-network
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3002/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  cart-service:
+    build: ./cart-service
+    container_name: cart-service
+    restart: unless-stopped
+    environment:
+      PORT: 3003
+      MONGO_URI: mongodb://mongo-cart:27017/cart_db
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      PRODUCT_SERVICE_URL: http://product-service:3002
+      NODE_ENV: ${NODE_ENV:-production}
+    ports:
+      - "3003:3003"
+    depends_on:
+      - mongo-cart
+      - product-service
+    networks:
+      - eshop-network
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3003/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  order-service:
+    build: ./order-service
+    container_name: order-service
+    restart: unless-stopped
+    environment:
+      PORT: 3004
+      MONGO_URI: mongodb://mongo-orders:27017/orders_db
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      PRODUCT_SERVICE_URL: http://product-service:3002
+      CART_SERVICE_URL: http://cart-service:3003
+      NOTIFICATION_SERVICE_URL: http://notification-service:3006
+      NODE_ENV: ${NODE_ENV:-production}
+    ports:
+      - "3004:3004"
+    depends_on:
+      - mongo-orders
+      - product-service
+      - cart-service
+      - notification-service
+    networks:
+      - eshop-network
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3004/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  payment-service:
+    build: ./payment-service
+    container_name: payment-service
+    restart: unless-stopped
+    environment:
+      PORT: 3005
+      MONGO_URI: mongodb://mongo-payments:27017/payments_db
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      ORDER_SERVICE_URL: http://order-service:3004
+      NOTIFICATION_SERVICE_URL: http://notification-service:3006
+      NODE_ENV: ${NODE_ENV:-production}
+    ports:
+      - "3005:3005"
+    depends_on:
+      - mongo-payments
+      - order-service
+    networks:
+      - eshop-network
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3005/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  notification-service:
+    build: ./notification-service
+    container_name: notification-service
+    restart: unless-stopped
+    environment:
+      PORT: 3006
+      MONGO_URI: mongodb://mongo-notifications:27017/notifications_db
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      SMTP_HOST: ${SMTP_HOST:-smtp.ethereal.email}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+      NODE_ENV: ${NODE_ENV:-production}
+    ports:
+      - "3006:3006"
+    depends_on:
+      - mongo-notifications
+    networks:
+      - eshop-network
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3006/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ─── Redis Caching Service ──────────────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: redis-cache
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    networks:
+      - eshop-network
+
+  # ─── Authentication Service ──────────────────────────────────────────────────
+  auth-service:
+    build: ./auth-service
+    container_name: auth-service
+    restart: unless-stopped
+    environment:
+      PORT: 3008
+      MONGO_URI: mongodb://mongo-users:27017/users_db
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:-changeme_in_production_refresh_please}
+      JWT_EXPIRES_IN: 15m
+      JWT_REFRESH_EXPIRES_IN: 7d
+      NODE_ENV: ${NODE_ENV:-production}
+      NOTIFICATION_SERVICE_URL: http://notification-service:3006
+    ports:
+      - "3008:3008"
+    depends_on:
+      - mongo-users
+      - redis
+    networks:
+      - eshop-network
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3008/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  api-gateway:
+    build: ./api-gateway
+    container_name: api-gateway
+    restart: unless-stopped
+    environment:
+      PORT: 3000
+      NODE_ENV: ${NODE_ENV:-production}
+      JWT_SECRET: ${JWT_SECRET:-changeme_in_production_please}
+      AUTH_SERVICE_URL: http://auth-service:3008
+      USER_SERVICE_URL: http://user-service:3001
+      PRODUCT_SERVICE_URL: http://product-service:3002
+      CART_SERVICE_URL: http://cart-service:3003
+      ORDER_SERVICE_URL: http://order-service:3004
+      PAYMENT_SERVICE_URL: http://payment-service:3005
+      NOTIFICATION_SERVICE_URL: http://notification-service:3006
+      RATE_LIMIT_WINDOW_MS: 900000
+      RATE_LIMIT_MAX: 200
+    ports:
+      - "3000:3000"
+    depends_on:
+      - auth-service
+      - user-service
+      - product-service
+      - cart-service
+      - order-service
+      - payment-service
+      - notification-service
+    networks:
+      - eshop-network
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+# ─── Named volumes (persistent MongoDB storage) ────────────────────────────────
+volumes:
+  mongo-users-data:
+  mongo-products-data:
+  mongo-cart-data:
+  mongo-orders-data:
+  mongo-payments-data:
+  mongo-notifications-data:
+
+# ─── Network ─────────────────────────────────────────────────────────────────
+networks:
+  eshop-network:
+    driver: bridge

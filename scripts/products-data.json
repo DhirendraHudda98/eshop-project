@@ -1,0 +1,5202 @@
+[
+  {
+    "name": "Samsung Galaxy S24 Ultra 256GB",
+    "description": "Flagship smartphone with 200MP camera, S Pen, titanium frame, and AI features. 6.8-inch Dynamic AMOLED display.",
+    "price": 134999,
+    "discount_price": 119999,
+    "mrp": 149999,
+    "subcategory": "smartphones",
+    "stock": 45,
+    "ratings_average": 4.6,
+    "ratings_count": 2340,
+    "is_featured": true,
+    "brand": "Samsung",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "smartphone",
+      "samsung",
+      "5g",
+      "flagship"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "iPhone 15 Pro Max 256GB",
+    "description": "Apple A17 Pro chip, 48MP camera system, titanium design, USB-C. The most powerful iPhone ever.",
+    "price": 159900,
+    "discount_price": 144900,
+    "mrp": 179900,
+    "subcategory": "smartphones",
+    "stock": 30,
+    "ratings_average": 4.7,
+    "ratings_count": 3120,
+    "is_featured": true,
+    "brand": "Apple",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "iphone",
+      "apple",
+      "5g",
+      "pro"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "OnePlus 12 256GB",
+    "description": "Snapdragon 8 Gen 3, 50MP Hasselblad camera, 100W SUPERVOOC charging, 2K display.",
+    "price": 64999,
+    "discount_price": 59999,
+    "mrp": 69999,
+    "subcategory": "smartphones",
+    "stock": 60,
+    "ratings_average": 4.4,
+    "ratings_count": 1890,
+    "is_featured": false,
+    "brand": "OnePlus",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "oneplus",
+      "smartphone",
+      "5g",
+      "flagship"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Redmi Note 13 Pro 5G",
+    "description": "200MP camera, Snapdragon 7s Gen 2, 67W turbo charging, 6.67-inch AMOLED. Best value 5G phone.",
+    "price": 22999,
+    "discount_price": 19999,
+    "mrp": 25999,
+    "subcategory": "smartphones",
+    "stock": 120,
+    "ratings_average": 4.2,
+    "ratings_count": 4560,
+    "is_featured": true,
+    "brand": "Xiaomi",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "redmi",
+      "budget",
+      "5g",
+      "camera"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Realme GT 5 Pro",
+    "description": "Snapdragon 8 Gen 3, 50MP Sony IMX890, 100W charging, 144Hz AMOLED. Performance beast.",
+    "price": 39999,
+    "discount_price": 35999,
+    "mrp": 44999,
+    "subcategory": "smartphones",
+    "stock": 55,
+    "ratings_average": 4.3,
+    "ratings_count": 1230,
+    "is_featured": false,
+    "brand": "Realme",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "realme",
+      "gaming",
+      "5g",
+      "performance"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Samsung Galaxy A55 5G",
+    "description": "Exynos 1480, 50MP OIS camera, 5000mAh battery, IP67 water resistance. Premium mid-range.",
+    "price": 39999,
+    "discount_price": 29999,
+    "mrp": 44999,
+    "subcategory": "smartphones",
+    "stock": 80,
+    "ratings_average": 4.1,
+    "ratings_count": 2100,
+    "is_featured": false,
+    "brand": "Samsung",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "samsung",
+      "mid-range",
+      "5g",
+      "waterproof"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Vivo X100 Pro",
+    "description": "Zeiss co-engineered 50MP camera, Dimensity 9300, 5400mAh battery. Photography focused flagship.",
+    "price": 89999,
+    "discount_price": 79999,
+    "mrp": 99999,
+    "subcategory": "smartphones",
+    "stock": 25,
+    "ratings_average": 4.5,
+    "ratings_count": 890,
+    "is_featured": false,
+    "brand": "Vivo",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "vivo",
+      "camera",
+      "zeiss",
+      "flagship"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "iQOO Neo 9 Pro",
+    "description": "Snapdragon 8 Gen 2, 50MP IMX920, 120W flash charge, 144Hz AMOLED. Gaming powerhouse.",
+    "price": 37999,
+    "discount_price": 33999,
+    "mrp": 41999,
+    "subcategory": "smartphones",
+    "stock": 70,
+    "ratings_average": 4.3,
+    "ratings_count": 1560,
+    "is_featured": false,
+    "brand": "iQOO",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "iqoo",
+      "gaming",
+      "5g",
+      "performance"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Nothing Phone 2a",
+    "description": "Glyph interface, Dimensity 7200 Pro, 50MP dual camera, clean Android. Unique transparent design.",
+    "price": 25999,
+    "discount_price": 22999,
+    "mrp": 29999,
+    "subcategory": "smartphones",
+    "stock": 90,
+    "ratings_average": 4.2,
+    "ratings_count": 2780,
+    "is_featured": false,
+    "brand": "Nothing",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "nothing",
+      "android",
+      "unique",
+      "mid-range"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Poco X6 Pro 5G",
+    "description": "Dimensity 8300 Ultra, 64MP triple camera, 67W charging, 120Hz AMOLED. Best gaming under 25K.",
+    "price": 24999,
+    "discount_price": 20999,
+    "mrp": 28999,
+    "subcategory": "smartphones",
+    "stock": 100,
+    "ratings_average": 4.1,
+    "ratings_count": 3450,
+    "is_featured": false,
+    "brand": "Poco",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6077802/pexels-photo-6077802.jpeg?w=400",
+        "alt": "Phone"
+      }
+    ],
+    "tags": [
+      "poco",
+      "gaming",
+      "budget",
+      "5g"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "MacBook Air M3 15-inch",
+    "description": "Apple M3 chip, 8GB RAM, 256GB SSD, 15.3-inch Liquid Retina, 18-hour battery. Ultra-thin laptop.",
+    "price": 134900,
+    "discount_price": 119900,
+    "mrp": 149900,
+    "subcategory": "laptops",
+    "stock": 20,
+    "ratings_average": 4.8,
+    "ratings_count": 1560,
+    "is_featured": true,
+    "brand": "Apple",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/18105/pexels-photo-18105.jpeg?w=400",
+        "alt": "Laptop"
+      }
+    ],
+    "tags": [
+      "macbook",
+      "apple",
+      "laptop",
+      "ultrabook"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "HP Pavilion 15 Ryzen 5",
+    "description": "AMD Ryzen 5 7530U, 16GB RAM, 512GB SSD, 15.6-inch FHD IPS. Perfect for work and entertainment.",
+    "price": 54990,
+    "discount_price": 44990,
+    "mrp": 64990,
+    "subcategory": "laptops",
+    "stock": 35,
+    "ratings_average": 4.2,
+    "ratings_count": 890,
+    "is_featured": false,
+    "brand": "HP",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/18105/pexels-photo-18105.jpeg?w=400",
+        "alt": "Laptop"
+      }
+    ],
+    "tags": [
+      "hp",
+      "laptop",
+      "ryzen",
+      "budget"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Lenovo IdeaPad Slim 3",
+    "description": "Intel Core i5-1235U, 8GB RAM, 512GB SSD, 15.6-inch FHD. Lightweight everyday laptop.",
+    "price": 47990,
+    "discount_price": 39990,
+    "mrp": 55990,
+    "subcategory": "laptops",
+    "stock": 50,
+    "ratings_average": 4,
+    "ratings_count": 1230,
+    "is_featured": false,
+    "brand": "Lenovo",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/18105/pexels-photo-18105.jpeg?w=400",
+        "alt": "Laptop"
+      }
+    ],
+    "tags": [
+      "lenovo",
+      "laptop",
+      "intel",
+      "slim"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "ASUS ROG Strix G16",
+    "description": "Intel Core i7-13650HX, RTX 4060, 16GB RAM, 512GB SSD. Gaming beast with 165Hz display.",
+    "price": 109990,
+    "discount_price": 94990,
+    "mrp": 129990,
+    "subcategory": "laptops",
+    "stock": 15,
+    "ratings_average": 4.5,
+    "ratings_count": 670,
+    "is_featured": true,
+    "brand": "ASUS",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/18105/pexels-photo-18105.jpeg?w=400",
+        "alt": "Laptop"
+      }
+    ],
+    "tags": [
+      "asus",
+      "gaming",
+      "rtx",
+      "laptop"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Dell XPS 13 Plus",
+    "description": "Intel Core i7-1360P, 16GB RAM, 512GB SSD, 13.4-inch OLED. Premium ultrabook.",
+    "price": 129990,
+    "discount_price": 109990,
+    "mrp": 149990,
+    "subcategory": "laptops",
+    "stock": 12,
+    "ratings_average": 4.4,
+    "ratings_count": 450,
+    "is_featured": false,
+    "brand": "Dell",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/18105/pexels-photo-18105.jpeg?w=400",
+        "alt": "Laptop"
+      }
+    ],
+    "tags": [
+      "dell",
+      "ultrabook",
+      "premium",
+      "oled"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Acer Aspire Lite 15",
+    "description": "AMD Ryzen 3 7320U, 8GB RAM, 512GB SSD, 15.6-inch FHD. Budget-friendly everyday laptop.",
+    "price": 31990,
+    "discount_price": 26990,
+    "mrp": 39990,
+    "subcategory": "laptops",
+    "stock": 65,
+    "ratings_average": 3.9,
+    "ratings_count": 890,
+    "is_featured": false,
+    "brand": "Acer",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/18105/pexels-photo-18105.jpeg?w=400",
+        "alt": "Laptop"
+      }
+    ],
+    "tags": [
+      "acer",
+      "budget",
+      "laptop",
+      "ryzen"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "description": "Industry-leading ANC, 30-hour battery, LDAC hi-res audio, multipoint connection. Best noise-cancelling.",
+    "price": 29990,
+    "discount_price": 22990,
+    "mrp": 34990,
+    "subcategory": "audio",
+    "stock": 55,
+    "ratings_average": 4.6,
+    "ratings_count": 3450,
+    "is_featured": true,
+    "brand": "Sony",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg?w=400",
+        "alt": "Headphones"
+      }
+    ],
+    "tags": [
+      "sony",
+      "headphones",
+      "anc",
+      "wireless"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "boAt Airdopes 141",
+    "description": "42H playtime, ENx noise cancellation, low latency mode, IPX4. Best budget TWS.",
+    "price": 1499,
+    "discount_price": 999,
+    "mrp": 2990,
+    "subcategory": "audio",
+    "stock": 200,
+    "ratings_average": 4,
+    "ratings_count": 12340,
+    "is_featured": true,
+    "brand": "boAt",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg?w=400",
+        "alt": "TWS"
+      }
+    ],
+    "tags": [
+      "boat",
+      "tws",
+      "budget",
+      "wireless"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "JBL Tune 230NC TWS",
+    "description": "Active Noise Cancellation, 40H battery, 6mm drivers, IPX4. JBL signature sound.",
+    "price": 5999,
+    "discount_price": 3499,
+    "mrp": 7999,
+    "subcategory": "audio",
+    "stock": 150,
+    "ratings_average": 4.2,
+    "ratings_count": 5670,
+    "is_featured": false,
+    "brand": "JBL",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg?w=400",
+        "alt": "TWS"
+      }
+    ],
+    "tags": [
+      "jbl",
+      "tws",
+      "anc",
+      "wireless"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Samsung Galaxy Buds FE",
+    "description": "ANC, 30H battery, 360 Audio, IPX2. Samsung ecosystem perfect companion.",
+    "price": 7999,
+    "discount_price": 4999,
+    "mrp": 9999,
+    "subcategory": "audio",
+    "stock": 100,
+    "ratings_average": 4.1,
+    "ratings_count": 2340,
+    "is_featured": false,
+    "brand": "Samsung",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg?w=400",
+        "alt": "TWS"
+      }
+    ],
+    "tags": [
+      "samsung",
+      "tws",
+      "anc",
+      "galaxy"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Noise ColorFit Pro 5",
+    "description": "1.85-inch AMOLED, functional crown, 5H GPS, 100+ sports. Smartwatch under 5K.",
+    "price": 4999,
+    "discount_price": 3499,
+    "mrp": 6999,
+    "subcategory": "wearables",
+    "stock": 180,
+    "ratings_average": 4,
+    "ratings_count": 8900,
+    "is_featured": true,
+    "brand": "Noise",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg?w=400",
+        "alt": "Watch"
+      }
+    ],
+    "tags": [
+      "noise",
+      "smartwatch",
+      "budget",
+      "gps"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Fire-Boltt Phoenix Ultra",
+    "description": "1.39-inch AMOLED, Bluetooth calling, 120 sports, SpO2, heart rate. Best-selling smartwatch.",
+    "price": 2999,
+    "discount_price": 1999,
+    "mrp": 4999,
+    "subcategory": "wearables",
+    "stock": 250,
+    "ratings_average": 3.9,
+    "ratings_count": 15600,
+    "is_featured": false,
+    "brand": "Fire-Boltt",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg?w=400",
+        "alt": "Watch"
+      }
+    ],
+    "tags": [
+      "fireboltt",
+      "smartwatch",
+      "calling",
+      "budget"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Samsung Galaxy Watch 6",
+    "description": "Exynos W930, Wear OS, BIA body composition, sapphire crystal. Premium smartwatch.",
+    "price": 30999,
+    "discount_price": 23999,
+    "mrp": 33999,
+    "subcategory": "wearables",
+    "stock": 35,
+    "ratings_average": 4.4,
+    "ratings_count": 1230,
+    "is_featured": false,
+    "brand": "Samsung",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg?w=400",
+        "alt": "Watch"
+      }
+    ],
+    "tags": [
+      "samsung",
+      "smartwatch",
+      "wearos",
+      "premium"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Apple Watch SE 2nd Gen",
+    "description": "S8 chip, crash detection, heart rate, sleep tracking. Best entry Apple Watch.",
+    "price": 29900,
+    "discount_price": 24900,
+    "mrp": 32900,
+    "subcategory": "wearables",
+    "stock": 40,
+    "ratings_average": 4.5,
+    "ratings_count": 2100,
+    "is_featured": false,
+    "brand": "Apple",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg?w=400",
+        "alt": "Watch"
+      }
+    ],
+    "tags": [
+      "apple",
+      "watch",
+      "smartwatch",
+      "health"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "LG 55-inch C3 OLED TV",
+    "description": "4K OLED evo, α9 Gen6 AI, Dolby Vision/Atmos, 120Hz, webOS 23. Best OLED TV.",
+    "price": 149990,
+    "discount_price": 109990,
+    "mrp": 189990,
+    "subcategory": "tvs",
+    "stock": 10,
+    "ratings_average": 4.7,
+    "ratings_count": 890,
+    "is_featured": true,
+    "brand": "LG",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6937400/pexels-photo-6937400.jpeg?w=400",
+        "alt": "TV"
+      }
+    ],
+    "tags": [
+      "lg",
+      "oled",
+      "4k",
+      "tv"
+    ],
+    "category": "electronics"
+  },
+  {
+    "name": "Men Cotton Slim Fit Shirt",
+    "description": "Men Cotton Slim Fit Shirt by Allen Solly. High quality, great value. Made for Indian consumers.",
+    "price": 6954,
+    "discount_price": 0,
+    "mrp": 9982,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 167,
+    "ratings_average": 4.2,
+    "ratings_count": 2922,
+    "is_featured": true,
+    "brand": "Allen Solly",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/375880/pexels-photo-375880.jpeg?w=400",
+        "alt": "Men Cotton Slim Fit Shirt"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "allen solly",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Chiffon Saree",
+    "description": "Women Chiffon Saree by Van Heusen. High quality, great value. Made for Indian consumers.",
+    "price": 6380,
+    "discount_price": 0,
+    "mrp": 8159,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 74,
+    "ratings_average": 4,
+    "ratings_count": 8229,
+    "is_featured": true,
+    "brand": "Van Heusen",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1487355/pexels-photo-1487355.jpeg?w=400",
+        "alt": "Women Chiffon Saree"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "van heusen",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Formal Trousers",
+    "description": "Men Formal Trousers by Peter England. High quality, great value. Made for Indian consumers.",
+    "price": 5793,
+    "discount_price": 4924,
+    "mrp": 8627,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 117,
+    "ratings_average": 4.3,
+    "ratings_count": 4164,
+    "is_featured": true,
+    "brand": "Peter England",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?w=400",
+        "alt": "Men Formal Trousers"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "peter england",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Kurti Set",
+    "description": "Women Kurti Set by Louis Philippe. High quality, great value. Made for Indian consumers.",
+    "price": 1865,
+    "discount_price": 0,
+    "mrp": 2468,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 98,
+    "ratings_average": 3.7,
+    "ratings_count": 3078,
+    "is_featured": true,
+    "brand": "Louis Philippe",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?w=400",
+        "alt": "Women Kurti Set"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "louis philippe",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Boys Printed T-Shirt",
+    "description": "Boys Printed T-Shirt by Park Avenue. High quality, great value. Made for Indian consumers.",
+    "price": 8592,
+    "discount_price": 7303,
+    "mrp": 12608,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 107,
+    "ratings_average": 4.6,
+    "ratings_count": 4947,
+    "is_featured": true,
+    "brand": "Park Avenue",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/375880/pexels-photo-375880.jpeg?w=400",
+        "alt": "Boys Printed T-Shirt"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "park avenue",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Girls Floral Dress",
+    "description": "Girls Floral Dress by Raymond. High quality, great value. Made for Indian consumers.",
+    "price": 8081,
+    "discount_price": 7273,
+    "mrp": 11114,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 52,
+    "ratings_average": 4.1,
+    "ratings_count": 1861,
+    "is_featured": false,
+    "brand": "Raymond",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?w=400",
+        "alt": "Girls Floral Dress"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "raymond",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Denim Jeans",
+    "description": "Men Denim Jeans by U.S. Polo. High quality, great value. Made for Indian consumers.",
+    "price": 5759,
+    "discount_price": 4434,
+    "mrp": 7721,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 61,
+    "ratings_average": 4.5,
+    "ratings_count": 9560,
+    "is_featured": false,
+    "brand": "U.S. Polo",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?w=400",
+        "alt": "Men Denim Jeans"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "u.s. polo",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Palazzo Pants",
+    "description": "Women Palazzo Pants by Levis. High quality, great value. Made for Indian consumers.",
+    "price": 6249,
+    "discount_price": 4937,
+    "mrp": 8664,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 183,
+    "ratings_average": 3.7,
+    "ratings_count": 6843,
+    "is_featured": false,
+    "brand": "Levis",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?w=400",
+        "alt": "Women Palazzo Pants"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "levis",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Running Shoes",
+    "description": "Men Running Shoes by Pepe Jeans. High quality, great value. Made for Indian consumers.",
+    "price": 6982,
+    "discount_price": 0,
+    "mrp": 7985,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 62,
+    "ratings_average": 4.9,
+    "ratings_count": 8226,
+    "is_featured": false,
+    "brand": "Pepe Jeans",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?w=400",
+        "alt": "Men Running Shoes"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "pepe jeans",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Block Heels",
+    "description": "Women Block Heels by Flying Machine. High quality, great value. Made for Indian consumers.",
+    "price": 721,
+    "discount_price": 0,
+    "mrp": 933,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 78,
+    "ratings_average": 4.2,
+    "ratings_count": 7646,
+    "is_featured": false,
+    "brand": "Flying Machine",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?w=400",
+        "alt": "Women Block Heels"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "flying machine",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Leather Belt",
+    "description": "Men Leather Belt by Allen Solly. High quality, great value. Made for Indian consumers.",
+    "price": 6848,
+    "discount_price": 4725,
+    "mrp": 10236,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 21,
+    "ratings_average": 3.7,
+    "ratings_count": 6764,
+    "is_featured": false,
+    "brand": "Allen Solly",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?w=400",
+        "alt": "Men Leather Belt"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "allen solly",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Dupatta",
+    "description": "Women Dupatta by Van Heusen. High quality, great value. Made for Indian consumers.",
+    "price": 1511,
+    "discount_price": 0,
+    "mrp": 2011,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 151,
+    "ratings_average": 4.4,
+    "ratings_count": 9076,
+    "is_featured": false,
+    "brand": "Van Heusen",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1487355/pexels-photo-1487355.jpeg?w=400",
+        "alt": "Women Dupatta"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "van heusen",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Polo T-Shirt",
+    "description": "Men Polo T-Shirt by Peter England. High quality, great value. Made for Indian consumers.",
+    "price": 8165,
+    "discount_price": 7675,
+    "mrp": 10602,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 196,
+    "ratings_average": 4.2,
+    "ratings_count": 1564,
+    "is_featured": false,
+    "brand": "Peter England",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/375880/pexels-photo-375880.jpeg?w=400",
+        "alt": "Men Polo T-Shirt"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "peter england",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Anarkali Kurta",
+    "description": "Women Anarkali Kurta by Louis Philippe. High quality, great value. Made for Indian consumers.",
+    "price": 4313,
+    "discount_price": 3019,
+    "mrp": 5917,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 75,
+    "ratings_average": 4.4,
+    "ratings_count": 2088,
+    "is_featured": false,
+    "brand": "Louis Philippe",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/375880/pexels-photo-375880.jpeg?w=400",
+        "alt": "Women Anarkali Kurta"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "louis philippe",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Boys School Uniform",
+    "description": "Boys School Uniform by Park Avenue. High quality, great value. Made for Indian consumers.",
+    "price": 1325,
+    "discount_price": 1047,
+    "mrp": 1908,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 129,
+    "ratings_average": 4.8,
+    "ratings_count": 9464,
+    "is_featured": false,
+    "brand": "Park Avenue",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?w=400",
+        "alt": "Boys School Uniform"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "park avenue",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Girls Frocks",
+    "description": "Girls Frocks by Raymond. High quality, great value. Made for Indian consumers.",
+    "price": 8805,
+    "discount_price": 7484,
+    "mrp": 10079,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 68,
+    "ratings_average": 4.4,
+    "ratings_count": 2883,
+    "is_featured": false,
+    "brand": "Raymond",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?w=400",
+        "alt": "Girls Frocks"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "raymond",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Track Pants",
+    "description": "Men Track Pants by U.S. Polo. High quality, great value. Made for Indian consumers.",
+    "price": 3329,
+    "discount_price": 0,
+    "mrp": 3918,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 129,
+    "ratings_average": 4.9,
+    "ratings_count": 7534,
+    "is_featured": false,
+    "brand": "U.S. Polo",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?w=400",
+        "alt": "Men Track Pants"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "u.s. polo",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Leggings",
+    "description": "Women Leggings by Levis. High quality, great value. Made for Indian consumers.",
+    "price": 5221,
+    "discount_price": 4803,
+    "mrp": 6245,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 156,
+    "ratings_average": 4.1,
+    "ratings_count": 2575,
+    "is_featured": false,
+    "brand": "Levis",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?w=400",
+        "alt": "Women Leggings"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "levis",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Hoodie",
+    "description": "Men Hoodie by Pepe Jeans. High quality, great value. Made for Indian consumers.",
+    "price": 2339,
+    "discount_price": 1591,
+    "mrp": 3414,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 183,
+    "ratings_average": 4.3,
+    "ratings_count": 5422,
+    "is_featured": false,
+    "brand": "Pepe Jeans",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/375880/pexels-photo-375880.jpeg?w=400",
+        "alt": "Men Hoodie"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "pepe jeans",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Cardigan",
+    "description": "Women Cardigan by Flying Machine. High quality, great value. Made for Indian consumers.",
+    "price": 6389,
+    "discount_price": 0,
+    "mrp": 7449,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 28,
+    "ratings_average": 3.7,
+    "ratings_count": 6096,
+    "is_featured": false,
+    "brand": "Flying Machine",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?w=400",
+        "alt": "Women Cardigan"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "flying machine",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Blazer",
+    "description": "Men Blazer by Allen Solly. High quality, great value. Made for Indian consumers.",
+    "price": 7520,
+    "discount_price": 0,
+    "mrp": 9848,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 115,
+    "ratings_average": 4,
+    "ratings_count": 1402,
+    "is_featured": false,
+    "brand": "Allen Solly",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/375880/pexels-photo-375880.jpeg?w=400",
+        "alt": "Men Blazer"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "allen solly",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Women Silk Saree",
+    "description": "Women Silk Saree by Van Heusen. High quality, great value. Made for Indian consumers.",
+    "price": 7139,
+    "discount_price": 0,
+    "mrp": 9720,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 90,
+    "ratings_average": 3.9,
+    "ratings_count": 8533,
+    "is_featured": false,
+    "brand": "Van Heusen",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1487355/pexels-photo-1487355.jpeg?w=400",
+        "alt": "Women Silk Saree"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "van heusen",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Boys Shorts",
+    "description": "Boys Shorts by Peter England. High quality, great value. Made for Indian consumers.",
+    "price": 7778,
+    "discount_price": 0,
+    "mrp": 11656,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 119,
+    "ratings_average": 3.7,
+    "ratings_count": 3493,
+    "is_featured": false,
+    "brand": "Peter England",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?w=400",
+        "alt": "Boys Shorts"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "peter england",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Girls Skirt",
+    "description": "Girls Skirt by Louis Philippe. High quality, great value. Made for Indian consumers.",
+    "price": 6991,
+    "discount_price": 0,
+    "mrp": 10275,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 175,
+    "ratings_average": 4.9,
+    "ratings_count": 7684,
+    "is_featured": false,
+    "brand": "Louis Philippe",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?w=400",
+        "alt": "Girls Skirt"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "louis philippe",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "Men Chinos",
+    "description": "Men Chinos by Park Avenue. High quality, great value. Made for Indian consumers.",
+    "price": 1089,
+    "discount_price": 1013,
+    "mrp": 1248,
+    "category": "clothing",
+    "subcategory": "apparel",
+    "stock": 42,
+    "ratings_average": 4.6,
+    "ratings_count": 6482,
+    "is_featured": false,
+    "brand": "Park Avenue",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?w=400",
+        "alt": "Men Chinos"
+      }
+    ],
+    "tags": [
+      "clothing",
+      "park avenue",
+      "apparel",
+      "india"
+    ]
+  },
+  {
+    "name": "The Immortals of Meluha",
+    "description": "The Immortals of Meluha by Penguin. High quality, great value. Made for Indian consumers.",
+    "price": 1116,
+    "discount_price": 926,
+    "mrp": 1237,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 104,
+    "ratings_average": 3.5,
+    "ratings_count": 1045,
+    "is_featured": true,
+    "brand": "Penguin",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The Immortals of Meluha"
+      }
+    ],
+    "tags": [
+      "books",
+      "penguin",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Wings of Fire - APJ Abdul Kalam",
+    "description": "Wings of Fire - APJ Abdul Kalam by Rupa. High quality, great value. Made for Indian consumers.",
+    "price": 429,
+    "discount_price": 360,
+    "mrp": 634,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 147,
+    "ratings_average": 4.1,
+    "ratings_count": 5412,
+    "is_featured": true,
+    "brand": "Rupa",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Wings of Fire - APJ Abdul Kalam"
+      }
+    ],
+    "tags": [
+      "books",
+      "rupa",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The White Tiger",
+    "description": "The White Tiger by HarperCollins. High quality, great value. Made for Indian consumers.",
+    "price": 2783,
+    "discount_price": 2393,
+    "mrp": 3588,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 160,
+    "ratings_average": 4.3,
+    "ratings_count": 987,
+    "is_featured": true,
+    "brand": "HarperCollins",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The White Tiger"
+      }
+    ],
+    "tags": [
+      "books",
+      "harpercollins",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Sacred Games",
+    "description": "Sacred Games by Hachette. High quality, great value. Made for Indian consumers.",
+    "price": 2492,
+    "discount_price": 0,
+    "mrp": 3259,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 9,
+    "ratings_average": 4.2,
+    "ratings_count": 8889,
+    "is_featured": true,
+    "brand": "Hachette",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Sacred Games"
+      }
+    ],
+    "tags": [
+      "books",
+      "hachette",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The God of Small Things",
+    "description": "The God of Small Things by Westland. High quality, great value. Made for Indian consumers.",
+    "price": 2433,
+    "discount_price": 1727,
+    "mrp": 3649,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 87,
+    "ratings_average": 4.8,
+    "ratings_count": 1403,
+    "is_featured": true,
+    "brand": "Westland",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The God of Small Things"
+      }
+    ],
+    "tags": [
+      "books",
+      "westland",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Midnight Children",
+    "description": "Midnight Children by Jaico. High quality, great value. Made for Indian consumers.",
+    "price": 2874,
+    "discount_price": 0,
+    "mrp": 3943,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 128,
+    "ratings_average": 3.5,
+    "ratings_count": 8763,
+    "is_featured": false,
+    "brand": "Jaico",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Midnight Children"
+      }
+    ],
+    "tags": [
+      "books",
+      "jaico",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "A Suitable Boy",
+    "description": "A Suitable Boy by Fingerprint. High quality, great value. Made for Indian consumers.",
+    "price": 662,
+    "discount_price": 602,
+    "mrp": 784,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 56,
+    "ratings_average": 3.9,
+    "ratings_count": 7303,
+    "is_featured": false,
+    "brand": "Fingerprint",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "A Suitable Boy"
+      }
+    ],
+    "tags": [
+      "books",
+      "fingerprint",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The Inheritance of Loss",
+    "description": "The Inheritance of Loss by Notion Press. High quality, great value. Made for Indian consumers.",
+    "price": 1588,
+    "discount_price": 1048,
+    "mrp": 2014,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 199,
+    "ratings_average": 4.8,
+    "ratings_count": 9328,
+    "is_featured": false,
+    "brand": "Notion Press",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The Inheritance of Loss"
+      }
+    ],
+    "tags": [
+      "books",
+      "notion press",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The Guide - RK Narayan",
+    "description": "The Guide - RK Narayan by Bloomsbury. High quality, great value. Made for Indian consumers.",
+    "price": 1480,
+    "discount_price": 0,
+    "mrp": 2107,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 194,
+    "ratings_average": 3.8,
+    "ratings_count": 8947,
+    "is_featured": false,
+    "brand": "Bloomsbury",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The Guide - RK Narayan"
+      }
+    ],
+    "tags": [
+      "books",
+      "bloomsbury",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Malgudi Days",
+    "description": "Malgudi Days by Pan Macmillan. High quality, great value. Made for Indian consumers.",
+    "price": 2194,
+    "discount_price": 0,
+    "mrp": 3080,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 158,
+    "ratings_average": 3.6,
+    "ratings_count": 7372,
+    "is_featured": false,
+    "brand": "Pan Macmillan",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Malgudi Days"
+      }
+    ],
+    "tags": [
+      "books",
+      "pan macmillan",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The Palace of Illusions",
+    "description": "The Palace of Illusions by Penguin. High quality, great value. Made for Indian consumers.",
+    "price": 2898,
+    "discount_price": 1942,
+    "mrp": 3560,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 70,
+    "ratings_average": 4.7,
+    "ratings_count": 213,
+    "is_featured": false,
+    "brand": "Penguin",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The Palace of Illusions"
+      }
+    ],
+    "tags": [
+      "books",
+      "penguin",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Jaya - Devdutt Pattanaik",
+    "description": "Jaya - Devdutt Pattanaik by Rupa. High quality, great value. Made for Indian consumers.",
+    "price": 1044,
+    "discount_price": 0,
+    "mrp": 1368,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 99,
+    "ratings_average": 3.9,
+    "ratings_count": 9064,
+    "is_featured": false,
+    "brand": "Rupa",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Jaya - Devdutt Pattanaik"
+      }
+    ],
+    "tags": [
+      "books",
+      "rupa",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Sita - Devdutt Pattanaik",
+    "description": "Sita - Devdutt Pattanaik by HarperCollins. High quality, great value. Made for Indian consumers.",
+    "price": 1808,
+    "discount_price": 1302,
+    "mrp": 2412,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 11,
+    "ratings_average": 4.1,
+    "ratings_count": 7057,
+    "is_featured": false,
+    "brand": "HarperCollins",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Sita - Devdutt Pattanaik"
+      }
+    ],
+    "tags": [
+      "books",
+      "harpercollins",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The Shiva Trilogy",
+    "description": "The Shiva Trilogy by Hachette. High quality, great value. Made for Indian consumers.",
+    "price": 1866,
+    "discount_price": 1605,
+    "mrp": 2658,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 141,
+    "ratings_average": 4.1,
+    "ratings_count": 3545,
+    "is_featured": false,
+    "brand": "Hachette",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The Shiva Trilogy"
+      }
+    ],
+    "tags": [
+      "books",
+      "hachette",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The Ram Chandra Series",
+    "description": "The Ram Chandra Series by Westland. High quality, great value. Made for Indian consumers.",
+    "price": 943,
+    "discount_price": 0,
+    "mrp": 1325,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 79,
+    "ratings_average": 3.7,
+    "ratings_count": 7112,
+    "is_featured": false,
+    "brand": "Westland",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The Ram Chandra Series"
+      }
+    ],
+    "tags": [
+      "books",
+      "westland",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Chanakyas Chant",
+    "description": "Chanakyas Chant by Jaico. High quality, great value. Made for Indian consumers.",
+    "price": 2392,
+    "discount_price": 0,
+    "mrp": 3399,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 85,
+    "ratings_average": 4.6,
+    "ratings_count": 2094,
+    "is_featured": false,
+    "brand": "Jaico",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Chanakyas Chant"
+      }
+    ],
+    "tags": [
+      "books",
+      "jaico",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The Krishna Key",
+    "description": "The Krishna Key by Fingerprint. High quality, great value. Made for Indian consumers.",
+    "price": 2704,
+    "discount_price": 0,
+    "mrp": 3085,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 174,
+    "ratings_average": 4.1,
+    "ratings_count": 7973,
+    "is_featured": false,
+    "brand": "Fingerprint",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "The Krishna Key"
+      }
+    ],
+    "tags": [
+      "books",
+      "fingerprint",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Dharmayoddha Kalki",
+    "description": "Dharmayoddha Kalki by Notion Press. High quality, great value. Made for Indian consumers.",
+    "price": 2435,
+    "discount_price": 2289,
+    "mrp": 3368,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 26,
+    "ratings_average": 4.1,
+    "ratings_count": 1432,
+    "is_featured": false,
+    "brand": "Notion Press",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Dharmayoddha Kalki"
+      }
+    ],
+    "tags": [
+      "books",
+      "notion press",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Asura - Anand Neelakantan",
+    "description": "Asura - Anand Neelakantan by Bloomsbury. High quality, great value. Made for Indian consumers.",
+    "price": 520,
+    "discount_price": 484,
+    "mrp": 601,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 162,
+    "ratings_average": 4.7,
+    "ratings_count": 8617,
+    "is_featured": false,
+    "brand": "Bloomsbury",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Asura - Anand Neelakantan"
+      }
+    ],
+    "tags": [
+      "books",
+      "bloomsbury",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Ajaya - Anand Neelakantan",
+    "description": "Ajaya - Anand Neelakantan by Pan Macmillan. High quality, great value. Made for Indian consumers.",
+    "price": 2474,
+    "discount_price": 2326,
+    "mrp": 2914,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 105,
+    "ratings_average": 4.3,
+    "ratings_count": 364,
+    "is_featured": false,
+    "brand": "Pan Macmillan",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Ajaya - Anand Neelakantan"
+      }
+    ],
+    "tags": [
+      "books",
+      "pan macmillan",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Rise of Sivagami",
+    "description": "Rise of Sivagami by Penguin. High quality, great value. Made for Indian consumers.",
+    "price": 2518,
+    "discount_price": 0,
+    "mrp": 3240,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 201,
+    "ratings_average": 4.5,
+    "ratings_count": 80,
+    "is_featured": false,
+    "brand": "Penguin",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Rise of Sivagami"
+      }
+    ],
+    "tags": [
+      "books",
+      "penguin",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "The Great Indian Novel",
+    "description": "The Great Indian Novel by Rupa. High quality, great value. Made for Indian consumers.",
+    "price": 2610,
+    "discount_price": 0,
+    "mrp": 3641,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 75,
+    "ratings_average": 4.1,
+    "ratings_count": 7839,
+    "is_featured": false,
+    "brand": "Rupa",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg?w=400",
+        "alt": "The Great Indian Novel"
+      }
+    ],
+    "tags": [
+      "books",
+      "rupa",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "A Fine Balance",
+    "description": "A Fine Balance by HarperCollins. High quality, great value. Made for Indian consumers.",
+    "price": 2134,
+    "discount_price": 0,
+    "mrp": 2959,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 189,
+    "ratings_average": 3.8,
+    "ratings_count": 8730,
+    "is_featured": false,
+    "brand": "HarperCollins",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "A Fine Balance"
+      }
+    ],
+    "tags": [
+      "books",
+      "harpercollins",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Such a Long Journey",
+    "description": "Such a Long Journey by Hachette. High quality, great value. Made for Indian consumers.",
+    "price": 1559,
+    "discount_price": 0,
+    "mrp": 1768,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 117,
+    "ratings_average": 4.5,
+    "ratings_count": 5297,
+    "is_featured": false,
+    "brand": "Hachette",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Such a Long Journey"
+      }
+    ],
+    "tags": [
+      "books",
+      "hachette",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Fasting Feasting",
+    "description": "Fasting Feasting by Westland. High quality, great value. Made for Indian consumers.",
+    "price": 1929,
+    "discount_price": 1485,
+    "mrp": 2586,
+    "category": "books",
+    "subcategory": "literature",
+    "stock": 43,
+    "ratings_average": 4.9,
+    "ratings_count": 537,
+    "is_featured": false,
+    "brand": "Westland",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/762252/pexels-photo-762252.jpeg?w=400",
+        "alt": "Fasting Feasting"
+      }
+    ],
+    "tags": [
+      "books",
+      "westland",
+      "literature",
+      "india"
+    ]
+  },
+  {
+    "name": "Prestige Pressure Cooker 5L",
+    "description": "Prestige Pressure Cooker 5L by Prestige. High quality, great value. Made for Indian consumers.",
+    "price": 49450,
+    "discount_price": 34121,
+    "mrp": 56875,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 54,
+    "ratings_average": 4.3,
+    "ratings_count": 5424,
+    "is_featured": true,
+    "brand": "Prestige",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1757547/pexels-photo-1757547.jpeg?w=400",
+        "alt": "Prestige Pressure Cooker 5L"
+      }
+    ],
+    "tags": [
+      "home",
+      "prestige",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Pigeon Non-Stick Cookware Set",
+    "description": "Pigeon Non-Stick Cookware Set by Pigeon. High quality, great value. Made for Indian consumers.",
+    "price": 18531,
+    "discount_price": 12416,
+    "mrp": 21791,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 14,
+    "ratings_average": 4.7,
+    "ratings_count": 2829,
+    "is_featured": true,
+    "brand": "Pigeon",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Pigeon Non-Stick Cookware Set"
+      }
+    ],
+    "tags": [
+      "home",
+      "pigeon",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Borosil Glass Mixing Bowl",
+    "description": "Borosil Glass Mixing Bowl by Butterfly. High quality, great value. Made for Indian consumers.",
+    "price": 20349,
+    "discount_price": 17297,
+    "mrp": 29781,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 6,
+    "ratings_average": 4.8,
+    "ratings_count": 1264,
+    "is_featured": true,
+    "brand": "Butterfly",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Borosil Glass Mixing Bowl"
+      }
+    ],
+    "tags": [
+      "home",
+      "butterfly",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Butterfly Mixer Grinder 750W",
+    "description": "Butterfly Mixer Grinder 750W by Borosil. High quality, great value. Made for Indian consumers.",
+    "price": 14038,
+    "discount_price": 10388,
+    "mrp": 15784,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 113,
+    "ratings_average": 4,
+    "ratings_count": 4767,
+    "is_featured": true,
+    "brand": "Borosil",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4057692/pexels-photo-4057692.jpeg?w=400",
+        "alt": "Butterfly Mixer Grinder 750W"
+      }
+    ],
+    "tags": [
+      "home",
+      "borosil",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Preethi Mixer Grinder 750W",
+    "description": "Preethi Mixer Grinder 750W by Milton. High quality, great value. Made for Indian consumers.",
+    "price": 11542,
+    "discount_price": 0,
+    "mrp": 16987,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 74,
+    "ratings_average": 4.6,
+    "ratings_count": 3678,
+    "is_featured": true,
+    "brand": "Milton",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4057692/pexels-photo-4057692.jpeg?w=400",
+        "alt": "Preethi Mixer Grinder 750W"
+      }
+    ],
+    "tags": [
+      "home",
+      "milton",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Bajaj Mixer Grinder 500W",
+    "description": "Bajaj Mixer Grinder 500W by Cello. High quality, great value. Made for Indian consumers.",
+    "price": 38497,
+    "discount_price": 25793,
+    "mrp": 46564,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 124,
+    "ratings_average": 3.8,
+    "ratings_count": 5308,
+    "is_featured": false,
+    "brand": "Cello",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4057692/pexels-photo-4057692.jpeg?w=400",
+        "alt": "Bajaj Mixer Grinder 500W"
+      }
+    ],
+    "tags": [
+      "home",
+      "cello",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Morphy Richards Kettle 1.7L",
+    "description": "Morphy Richards Kettle 1.7L by Havells. High quality, great value. Made for Indian consumers.",
+    "price": 30439,
+    "discount_price": 27699,
+    "mrp": 41144,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 121,
+    "ratings_average": 4.8,
+    "ratings_count": 8358,
+    "is_featured": false,
+    "brand": "Havells",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/410648/pexels-photo-410648.jpeg?w=400",
+        "alt": "Morphy Richards Kettle 1.7L"
+      }
+    ],
+    "tags": [
+      "home",
+      "havells",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Prestige Induction Cooktop",
+    "description": "Prestige Induction Cooktop by Bajaj. High quality, great value. Made for Indian consumers.",
+    "price": 42715,
+    "discount_price": 0,
+    "mrp": 51346,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 146,
+    "ratings_average": 4,
+    "ratings_count": 3014,
+    "is_featured": false,
+    "brand": "Bajaj",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Prestige Induction Cooktop"
+      }
+    ],
+    "tags": [
+      "home",
+      "bajaj",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Bajaj Air Cooler",
+    "description": "Bajaj Air Cooler by Orient. High quality, great value. Made for Indian consumers.",
+    "price": 16356,
+    "discount_price": 11940,
+    "mrp": 19213,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 29,
+    "ratings_average": 4.5,
+    "ratings_count": 3332,
+    "is_featured": false,
+    "brand": "Orient",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Bajaj Air Cooler"
+      }
+    ],
+    "tags": [
+      "home",
+      "orient",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Symphony Air Cooler",
+    "description": "Symphony Air Cooler by Syska. High quality, great value. Made for Indian consumers.",
+    "price": 25657,
+    "discount_price": 0,
+    "mrp": 36416,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 204,
+    "ratings_average": 4.2,
+    "ratings_count": 1618,
+    "is_featured": false,
+    "brand": "Syska",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Symphony Air Cooler"
+      }
+    ],
+    "tags": [
+      "home",
+      "syska",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Havells Fan",
+    "description": "Havells Fan by Prestige. High quality, great value. Made for Indian consumers.",
+    "price": 28577,
+    "discount_price": 23147,
+    "mrp": 38584,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 182,
+    "ratings_average": 3.7,
+    "ratings_count": 4402,
+    "is_featured": false,
+    "brand": "Prestige",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Havells Fan"
+      }
+    ],
+    "tags": [
+      "home",
+      "prestige",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Orient Ceiling Fan",
+    "description": "Orient Ceiling Fan by Pigeon. High quality, great value. Made for Indian consumers.",
+    "price": 18810,
+    "discount_price": 13355,
+    "mrp": 23891,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 56,
+    "ratings_average": 3.9,
+    "ratings_count": 1026,
+    "is_featured": false,
+    "brand": "Pigeon",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Orient Ceiling Fan"
+      }
+    ],
+    "tags": [
+      "home",
+      "pigeon",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Crompton Ceiling Fan",
+    "description": "Crompton Ceiling Fan by Butterfly. High quality, great value. Made for Indian consumers.",
+    "price": 20032,
+    "discount_price": 14623,
+    "mrp": 24493,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 136,
+    "ratings_average": 4.7,
+    "ratings_count": 4392,
+    "is_featured": false,
+    "brand": "Butterfly",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Crompton Ceiling Fan"
+      }
+    ],
+    "tags": [
+      "home",
+      "butterfly",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Bajaj Room Heater",
+    "description": "Bajaj Room Heater by Borosil. High quality, great value. Made for Indian consumers.",
+    "price": 46602,
+    "discount_price": 42874,
+    "mrp": 53464,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 196,
+    "ratings_average": 4.8,
+    "ratings_count": 9979,
+    "is_featured": false,
+    "brand": "Borosil",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Bajaj Room Heater"
+      }
+    ],
+    "tags": [
+      "home",
+      "borosil",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Havells Room Heater",
+    "description": "Havells Room Heater by Milton. High quality, great value. Made for Indian consumers.",
+    "price": 7771,
+    "discount_price": 0,
+    "mrp": 11556,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 77,
+    "ratings_average": 3.7,
+    "ratings_count": 8873,
+    "is_featured": false,
+    "brand": "Milton",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Havells Room Heater"
+      }
+    ],
+    "tags": [
+      "home",
+      "milton",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Philips LED Bulb Pack",
+    "description": "Philips LED Bulb Pack by Cello. High quality, great value. Made for Indian consumers.",
+    "price": 40710,
+    "discount_price": 35418,
+    "mrp": 48804,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 133,
+    "ratings_average": 4.1,
+    "ratings_count": 3585,
+    "is_featured": false,
+    "brand": "Cello",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Philips LED Bulb Pack"
+      }
+    ],
+    "tags": [
+      "home",
+      "cello",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Syska LED Bulb Pack",
+    "description": "Syska LED Bulb Pack by Havells. High quality, great value. Made for Indian consumers.",
+    "price": 42707,
+    "discount_price": 32030,
+    "mrp": 57808,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 77,
+    "ratings_average": 4.2,
+    "ratings_count": 135,
+    "is_featured": false,
+    "brand": "Havells",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Syska LED Bulb Pack"
+      }
+    ],
+    "tags": [
+      "home",
+      "havells",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Wipro LED Bulb Pack",
+    "description": "Wipro LED Bulb Pack by Bajaj. High quality, great value. Made for Indian consumers.",
+    "price": 12867,
+    "discount_price": 8750,
+    "mrp": 17607,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 112,
+    "ratings_average": 4.3,
+    "ratings_count": 4746,
+    "is_featured": false,
+    "brand": "Bajaj",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Wipro LED Bulb Pack"
+      }
+    ],
+    "tags": [
+      "home",
+      "bajaj",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Philips LED Tube Light",
+    "description": "Philips LED Tube Light by Orient. High quality, great value. Made for Indian consumers.",
+    "price": 12144,
+    "discount_price": 0,
+    "mrp": 13945,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 151,
+    "ratings_average": 4.4,
+    "ratings_count": 5235,
+    "is_featured": false,
+    "brand": "Orient",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Philips LED Tube Light"
+      }
+    ],
+    "tags": [
+      "home",
+      "orient",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Syska LED Tube Light",
+    "description": "Syska LED Tube Light by Syska. High quality, great value. Made for Indian consumers.",
+    "price": 46556,
+    "discount_price": 41435,
+    "mrp": 67413,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 15,
+    "ratings_average": 4.7,
+    "ratings_count": 1463,
+    "is_featured": false,
+    "brand": "Syska",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Syska LED Tube Light"
+      }
+    ],
+    "tags": [
+      "home",
+      "syska",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Havells LED Tube Light",
+    "description": "Havells LED Tube Light by Prestige. High quality, great value. Made for Indian consumers.",
+    "price": 7534,
+    "discount_price": 6178,
+    "mrp": 8322,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 39,
+    "ratings_average": 3.5,
+    "ratings_count": 7307,
+    "is_featured": false,
+    "brand": "Prestige",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Havells LED Tube Light"
+      }
+    ],
+    "tags": [
+      "home",
+      "prestige",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Philips Desk Lamp",
+    "description": "Philips Desk Lamp by Pigeon. High quality, great value. Made for Indian consumers.",
+    "price": 6962,
+    "discount_price": 0,
+    "mrp": 9039,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 137,
+    "ratings_average": 4.2,
+    "ratings_count": 7097,
+    "is_featured": false,
+    "brand": "Pigeon",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Philips Desk Lamp"
+      }
+    ],
+    "tags": [
+      "home",
+      "pigeon",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Wipro Desk Lamp",
+    "description": "Wipro Desk Lamp by Butterfly. High quality, great value. Made for Indian consumers.",
+    "price": 10036,
+    "discount_price": 0,
+    "mrp": 14667,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 109,
+    "ratings_average": 4.9,
+    "ratings_count": 2289,
+    "is_featured": false,
+    "brand": "Butterfly",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Wipro Desk Lamp"
+      }
+    ],
+    "tags": [
+      "home",
+      "butterfly",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Havells Desk Lamp",
+    "description": "Havells Desk Lamp by Borosil. High quality, great value. Made for Indian consumers.",
+    "price": 8198,
+    "discount_price": 0,
+    "mrp": 11028,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 113,
+    "ratings_average": 4.5,
+    "ratings_count": 7509,
+    "is_featured": false,
+    "brand": "Borosil",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Havells Desk Lamp"
+      }
+    ],
+    "tags": [
+      "home",
+      "borosil",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "Prestige Gas Stove 4 Burner",
+    "description": "Prestige Gas Stove 4 Burner by Milton. High quality, great value. Made for Indian consumers.",
+    "price": 11974,
+    "discount_price": 0,
+    "mrp": 16317,
+    "category": "home",
+    "subcategory": "kitchen",
+    "stock": 82,
+    "ratings_average": 4.2,
+    "ratings_count": 9644,
+    "is_featured": false,
+    "brand": "Milton",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?w=400",
+        "alt": "Prestige Gas Stove 4 Burner"
+      }
+    ],
+    "tags": [
+      "home",
+      "milton",
+      "kitchen",
+      "india"
+    ]
+  },
+  {
+    "name": "SG Cricket Bat",
+    "description": "SG Cricket Bat by Yonex. High quality, great value. Made for Indian consumers.",
+    "price": 870,
+    "discount_price": 574,
+    "mrp": 1222,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 197,
+    "ratings_average": 4.8,
+    "ratings_count": 7419,
+    "is_featured": true,
+    "brand": "Yonex",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "SG Cricket Bat"
+      }
+    ],
+    "tags": [
+      "sports",
+      "yonex",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "SS Cricket Bat",
+    "description": "SS Cricket Bat by Boldfit. High quality, great value. Made for Indian consumers.",
+    "price": 25262,
+    "discount_price": 0,
+    "mrp": 36628,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 138,
+    "ratings_average": 4.7,
+    "ratings_count": 3574,
+    "is_featured": true,
+    "brand": "Boldfit",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "SS Cricket Bat"
+      }
+    ],
+    "tags": [
+      "sports",
+      "boldfit",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "MRF Cricket Bat",
+    "description": "MRF Cricket Bat by Cult. High quality, great value. Made for Indian consumers.",
+    "price": 4297,
+    "discount_price": 0,
+    "mrp": 5042,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 79,
+    "ratings_average": 3.6,
+    "ratings_count": 8195,
+    "is_featured": true,
+    "brand": "Cult",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "MRF Cricket Bat"
+      }
+    ],
+    "tags": [
+      "sports",
+      "cult",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Cosco Football",
+    "description": "Cosco Football by Nivia. High quality, great value. Made for Indian consumers.",
+    "price": 24853,
+    "discount_price": 0,
+    "mrp": 29462,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 116,
+    "ratings_average": 4.7,
+    "ratings_count": 5196,
+    "is_featured": true,
+    "brand": "Nivia",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Cosco Football"
+      }
+    ],
+    "tags": [
+      "sports",
+      "nivia",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Nivia Football",
+    "description": "Nivia Football by Cosco. High quality, great value. Made for Indian consumers.",
+    "price": 18534,
+    "discount_price": 15569,
+    "mrp": 23509,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 183,
+    "ratings_average": 4.2,
+    "ratings_count": 7820,
+    "is_featured": true,
+    "brand": "Cosco",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Nivia Football"
+      }
+    ],
+    "tags": [
+      "sports",
+      "cosco",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Adidas Football",
+    "description": "Adidas Football by SG. High quality, great value. Made for Indian consumers.",
+    "price": 9201,
+    "discount_price": 7085,
+    "mrp": 11046,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 61,
+    "ratings_average": 4.7,
+    "ratings_count": 8731,
+    "is_featured": false,
+    "brand": "SG",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Adidas Football"
+      }
+    ],
+    "tags": [
+      "sports",
+      "sg",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Yonex Badminton Racket",
+    "description": "Yonex Badminton Racket by SS. High quality, great value. Made for Indian consumers.",
+    "price": 17653,
+    "discount_price": 16064,
+    "mrp": 25611,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 139,
+    "ratings_average": 3.5,
+    "ratings_count": 3052,
+    "is_featured": false,
+    "brand": "SS",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Yonex Badminton Racket"
+      }
+    ],
+    "tags": [
+      "sports",
+      "ss",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Li-Ning Badminton Racket",
+    "description": "Li-Ning Badminton Racket by Adidas. High quality, great value. Made for Indian consumers.",
+    "price": 25322,
+    "discount_price": 17472,
+    "mrp": 29610,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 91,
+    "ratings_average": 4.5,
+    "ratings_count": 3963,
+    "is_featured": false,
+    "brand": "Adidas",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Li-Ning Badminton Racket"
+      }
+    ],
+    "tags": [
+      "sports",
+      "adidas",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Cosco Badminton Racket",
+    "description": "Cosco Badminton Racket by Nike. High quality, great value. Made for Indian consumers.",
+    "price": 7606,
+    "discount_price": 5705,
+    "mrp": 9571,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 122,
+    "ratings_average": 4.2,
+    "ratings_count": 7141,
+    "is_featured": false,
+    "brand": "Nike",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Cosco Badminton Racket"
+      }
+    ],
+    "tags": [
+      "sports",
+      "nike",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Nivia Volleyball",
+    "description": "Nivia Volleyball by Puma. High quality, great value. Made for Indian consumers.",
+    "price": 15122,
+    "discount_price": 0,
+    "mrp": 21085,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 74,
+    "ratings_average": 3.6,
+    "ratings_count": 2551,
+    "is_featured": false,
+    "brand": "Puma",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Nivia Volleyball"
+      }
+    ],
+    "tags": [
+      "sports",
+      "puma",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Cosco Volleyball",
+    "description": "Cosco Volleyball by Yonex. High quality, great value. Made for Indian consumers.",
+    "price": 6034,
+    "discount_price": 4103,
+    "mrp": 7396,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 159,
+    "ratings_average": 4.9,
+    "ratings_count": 7449,
+    "is_featured": false,
+    "brand": "Yonex",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Cosco Volleyball"
+      }
+    ],
+    "tags": [
+      "sports",
+      "yonex",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Mikasa Volleyball",
+    "description": "Mikasa Volleyball by Boldfit. High quality, great value. Made for Indian consumers.",
+    "price": 4640,
+    "discount_price": 0,
+    "mrp": 6905,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 135,
+    "ratings_average": 5,
+    "ratings_count": 9405,
+    "is_featured": false,
+    "brand": "Boldfit",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Mikasa Volleyball"
+      }
+    ],
+    "tags": [
+      "sports",
+      "boldfit",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Nivia Basketball",
+    "description": "Nivia Basketball by Cult. High quality, great value. Made for Indian consumers.",
+    "price": 8056,
+    "discount_price": 0,
+    "mrp": 9750,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 78,
+    "ratings_average": 4.4,
+    "ratings_count": 272,
+    "is_featured": false,
+    "brand": "Cult",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Nivia Basketball"
+      }
+    ],
+    "tags": [
+      "sports",
+      "cult",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Cosco Basketball",
+    "description": "Cosco Basketball by Nivia. High quality, great value. Made for Indian consumers.",
+    "price": 25361,
+    "discount_price": 16738,
+    "mrp": 32658,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 132,
+    "ratings_average": 4.9,
+    "ratings_count": 4712,
+    "is_featured": false,
+    "brand": "Nivia",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Cosco Basketball"
+      }
+    ],
+    "tags": [
+      "sports",
+      "nivia",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Spalding Basketball",
+    "description": "Spalding Basketball by Cosco. High quality, great value. Made for Indian consumers.",
+    "price": 17884,
+    "discount_price": 15380,
+    "mrp": 24198,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 138,
+    "ratings_average": 4,
+    "ratings_count": 5003,
+    "is_featured": false,
+    "brand": "Cosco",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Spalding Basketball"
+      }
+    ],
+    "tags": [
+      "sports",
+      "cosco",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Yonex Shuttlecock",
+    "description": "Yonex Shuttlecock by SG. High quality, great value. Made for Indian consumers.",
+    "price": 856,
+    "discount_price": 0,
+    "mrp": 999,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 106,
+    "ratings_average": 3.5,
+    "ratings_count": 8242,
+    "is_featured": false,
+    "brand": "SG",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Yonex Shuttlecock"
+      }
+    ],
+    "tags": [
+      "sports",
+      "sg",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Li-Ning Shuttlecock",
+    "description": "Li-Ning Shuttlecock by SS. High quality, great value. Made for Indian consumers.",
+    "price": 9480,
+    "discount_price": 6636,
+    "mrp": 11921,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 70,
+    "ratings_average": 4.9,
+    "ratings_count": 6393,
+    "is_featured": false,
+    "brand": "SS",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Li-Ning Shuttlecock"
+      }
+    ],
+    "tags": [
+      "sports",
+      "ss",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Cosco Shuttlecock",
+    "description": "Cosco Shuttlecock by Adidas. High quality, great value. Made for Indian consumers.",
+    "price": 17315,
+    "discount_price": 14025,
+    "mrp": 20264,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 204,
+    "ratings_average": 3.7,
+    "ratings_count": 292,
+    "is_featured": false,
+    "brand": "Adidas",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "Cosco Shuttlecock"
+      }
+    ],
+    "tags": [
+      "sports",
+      "adidas",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "SG Cricket Gloves",
+    "description": "SG Cricket Gloves by Nike. High quality, great value. Made for Indian consumers.",
+    "price": 22478,
+    "discount_price": 0,
+    "mrp": 27972,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 23,
+    "ratings_average": 4.2,
+    "ratings_count": 5108,
+    "is_featured": false,
+    "brand": "Nike",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "SG Cricket Gloves"
+      }
+    ],
+    "tags": [
+      "sports",
+      "nike",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "SS Cricket Gloves",
+    "description": "SS Cricket Gloves by Puma. High quality, great value. Made for Indian consumers.",
+    "price": 12160,
+    "discount_price": 8390,
+    "mrp": 15163,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 168,
+    "ratings_average": 4.1,
+    "ratings_count": 912,
+    "is_featured": false,
+    "brand": "Puma",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "SS Cricket Gloves"
+      }
+    ],
+    "tags": [
+      "sports",
+      "puma",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "MRF Cricket Gloves",
+    "description": "MRF Cricket Gloves by Yonex. High quality, great value. Made for Indian consumers.",
+    "price": 26754,
+    "discount_price": 25416,
+    "mrp": 30983,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 137,
+    "ratings_average": 4.8,
+    "ratings_count": 4105,
+    "is_featured": false,
+    "brand": "Yonex",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "MRF Cricket Gloves"
+      }
+    ],
+    "tags": [
+      "sports",
+      "yonex",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "SG Cricket Pads",
+    "description": "SG Cricket Pads by Boldfit. High quality, great value. Made for Indian consumers.",
+    "price": 15748,
+    "discount_price": 11339,
+    "mrp": 23478,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 161,
+    "ratings_average": 3.6,
+    "ratings_count": 938,
+    "is_featured": false,
+    "brand": "Boldfit",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "SG Cricket Pads"
+      }
+    ],
+    "tags": [
+      "sports",
+      "boldfit",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "SS Cricket Pads",
+    "description": "SS Cricket Pads by Cult. High quality, great value. Made for Indian consumers.",
+    "price": 20164,
+    "discount_price": 0,
+    "mrp": 29031,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 33,
+    "ratings_average": 4.6,
+    "ratings_count": 6811,
+    "is_featured": false,
+    "brand": "Cult",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "SS Cricket Pads"
+      }
+    ],
+    "tags": [
+      "sports",
+      "cult",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "MRF Cricket Pads",
+    "description": "MRF Cricket Pads by Nivia. High quality, great value. Made for Indian consumers.",
+    "price": 2928,
+    "discount_price": 0,
+    "mrp": 3644,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 179,
+    "ratings_average": 4.2,
+    "ratings_count": 107,
+    "is_featured": false,
+    "brand": "Nivia",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "MRF Cricket Pads"
+      }
+    ],
+    "tags": [
+      "sports",
+      "nivia",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "SG Cricket Helmet",
+    "description": "SG Cricket Helmet by Cosco. High quality, great value. Made for Indian consumers.",
+    "price": 18904,
+    "discount_price": 16636,
+    "mrp": 27933,
+    "category": "sports",
+    "subcategory": "fitness",
+    "stock": 55,
+    "ratings_average": 4.3,
+    "ratings_count": 6222,
+    "is_featured": false,
+    "brand": "Cosco",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?w=400",
+        "alt": "SG Cricket Helmet"
+      }
+    ],
+    "tags": [
+      "sports",
+      "cosco",
+      "fitness",
+      "india"
+    ]
+  },
+  {
+    "name": "Lakme Absolute Skin Kit",
+    "description": "Lakme Absolute Skin Kit by Lakme. High quality, great value. Made for Indian consumers.",
+    "price": 3013,
+    "discount_price": 0,
+    "mrp": 3945,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 73,
+    "ratings_average": 4.8,
+    "ratings_count": 792,
+    "is_featured": true,
+    "brand": "Lakme",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Lakme Absolute Skin Kit"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "lakme",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Maybelline Fit Me Foundation",
+    "description": "Maybelline Fit Me Foundation by Maybelline. High quality, great value. Made for Indian consumers.",
+    "price": 3908,
+    "discount_price": 0,
+    "mrp": 4789,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 152,
+    "ratings_average": 4,
+    "ratings_count": 4601,
+    "is_featured": true,
+    "brand": "Maybelline",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?w=400",
+        "alt": "Maybelline Fit Me Foundation"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "maybelline",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "LOreal Paris Revitalift",
+    "description": "LOreal Paris Revitalift by LOreal. High quality, great value. Made for Indian consumers.",
+    "price": 535,
+    "discount_price": 0,
+    "mrp": 594,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 108,
+    "ratings_average": 3.9,
+    "ratings_count": 8040,
+    "is_featured": true,
+    "brand": "LOreal",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "LOreal Paris Revitalift"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "loreal",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Biotique Bio Fruit Pack",
+    "description": "Biotique Bio Fruit Pack by Biotique. High quality, great value. Made for Indian consumers.",
+    "price": 4475,
+    "discount_price": 3356,
+    "mrp": 6430,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 154,
+    "ratings_average": 4.5,
+    "ratings_count": 9277,
+    "is_featured": true,
+    "brand": "Biotique",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Biotique Bio Fruit Pack"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "biotique",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Mamaearth Vitamin C Serum",
+    "description": "Mamaearth Vitamin C Serum by Mamaearth. High quality, great value. Made for Indian consumers.",
+    "price": 2418,
+    "discount_price": 1668,
+    "mrp": 2904,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 186,
+    "ratings_average": 4.4,
+    "ratings_count": 7420,
+    "is_featured": true,
+    "brand": "Mamaearth",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Mamaearth Vitamin C Serum"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "mamaearth",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Plum Green Tea Toner",
+    "description": "Plum Green Tea Toner by Plum. High quality, great value. Made for Indian consumers.",
+    "price": 1007,
+    "discount_price": 0,
+    "mrp": 1431,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 60,
+    "ratings_average": 4.5,
+    "ratings_count": 8167,
+    "is_featured": false,
+    "brand": "Plum",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Plum Green Tea Toner"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "plum",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "WOW Apple Cider Vinegar Shampoo",
+    "description": "WOW Apple Cider Vinegar Shampoo by WOW. High quality, great value. Made for Indian consumers.",
+    "price": 2819,
+    "discount_price": 0,
+    "mrp": 3238,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 65,
+    "ratings_average": 4.8,
+    "ratings_count": 3431,
+    "is_featured": false,
+    "brand": "WOW",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3762875/pexels-photo-3762875.jpeg?w=400",
+        "alt": "WOW Apple Cider Vinegar Shampoo"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "wow",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Loreal Paris Shampoo",
+    "description": "Loreal Paris Shampoo by Neutrogena. High quality, great value. Made for Indian consumers.",
+    "price": 3288,
+    "discount_price": 2433,
+    "mrp": 4597,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 9,
+    "ratings_average": 4.3,
+    "ratings_count": 8638,
+    "is_featured": false,
+    "brand": "Neutrogena",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3762875/pexels-photo-3762875.jpeg?w=400",
+        "alt": "Loreal Paris Shampoo"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "neutrogena",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Dove Intense Damage Repair",
+    "description": "Dove Intense Damage Repair by Himalaya. High quality, great value. Made for Indian consumers.",
+    "price": 2059,
+    "discount_price": 0,
+    "mrp": 2433,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 89,
+    "ratings_average": 3.8,
+    "ratings_count": 5561,
+    "is_featured": false,
+    "brand": "Himalaya",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Dove Intense Damage Repair"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "himalaya",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Nivea Body Lotion",
+    "description": "Nivea Body Lotion by Dove. High quality, great value. Made for Indian consumers.",
+    "price": 2928,
+    "discount_price": 0,
+    "mrp": 3371,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 29,
+    "ratings_average": 3.6,
+    "ratings_count": 8619,
+    "is_featured": false,
+    "brand": "Dove",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Nivea Body Lotion"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "dove",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Vaseline Body Lotion",
+    "description": "Vaseline Body Lotion by Lakme. High quality, great value. Made for Indian consumers.",
+    "price": 145,
+    "discount_price": 109,
+    "mrp": 184,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 29,
+    "ratings_average": 3.8,
+    "ratings_count": 1034,
+    "is_featured": false,
+    "brand": "Lakme",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Vaseline Body Lotion"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "lakme",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Himalaya Body Lotion",
+    "description": "Himalaya Body Lotion by Maybelline. High quality, great value. Made for Indian consumers.",
+    "price": 460,
+    "discount_price": 368,
+    "mrp": 525,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 89,
+    "ratings_average": 4.4,
+    "ratings_count": 5496,
+    "is_featured": false,
+    "brand": "Maybelline",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Himalaya Body Lotion"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "maybelline",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Neutrogena Sunscreen SPF 50",
+    "description": "Neutrogena Sunscreen SPF 50 by LOreal. High quality, great value. Made for Indian consumers.",
+    "price": 842,
+    "discount_price": 0,
+    "mrp": 1221,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 161,
+    "ratings_average": 5,
+    "ratings_count": 1002,
+    "is_featured": false,
+    "brand": "LOreal",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Neutrogena Sunscreen SPF 50"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "loreal",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Lakme Sunscreen SPF 50",
+    "description": "Lakme Sunscreen SPF 50 by Biotique. High quality, great value. Made for Indian consumers.",
+    "price": 3519,
+    "discount_price": 2534,
+    "mrp": 4877,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 52,
+    "ratings_average": 4.2,
+    "ratings_count": 3602,
+    "is_featured": false,
+    "brand": "Biotique",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Lakme Sunscreen SPF 50"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "biotique",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Biotique Sunscreen SPF 50",
+    "description": "Biotique Sunscreen SPF 50 by Mamaearth. High quality, great value. Made for Indian consumers.",
+    "price": 2892,
+    "discount_price": 2458,
+    "mrp": 3230,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 187,
+    "ratings_average": 4.4,
+    "ratings_count": 7515,
+    "is_featured": false,
+    "brand": "Mamaearth",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Biotique Sunscreen SPF 50"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "mamaearth",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "MAC Lipstick",
+    "description": "MAC Lipstick by Plum. High quality, great value. Made for Indian consumers.",
+    "price": 601,
+    "discount_price": 517,
+    "mrp": 871,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 156,
+    "ratings_average": 4.6,
+    "ratings_count": 737,
+    "is_featured": false,
+    "brand": "Plum",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?w=400",
+        "alt": "MAC Lipstick"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "plum",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Lakme Lipstick",
+    "description": "Lakme Lipstick by WOW. High quality, great value. Made for Indian consumers.",
+    "price": 3211,
+    "discount_price": 0,
+    "mrp": 4028,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 58,
+    "ratings_average": 3.7,
+    "ratings_count": 8164,
+    "is_featured": false,
+    "brand": "WOW",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?w=400",
+        "alt": "Lakme Lipstick"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "wow",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Maybelline Lipstick",
+    "description": "Maybelline Lipstick by Neutrogena. High quality, great value. Made for Indian consumers.",
+    "price": 3083,
+    "discount_price": 2590,
+    "mrp": 3975,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 177,
+    "ratings_average": 4.2,
+    "ratings_count": 4514,
+    "is_featured": false,
+    "brand": "Neutrogena",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?w=400",
+        "alt": "Maybelline Lipstick"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "neutrogena",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Revlon Nail Enamel",
+    "description": "Revlon Nail Enamel by Himalaya. High quality, great value. Made for Indian consumers.",
+    "price": 2313,
+    "discount_price": 0,
+    "mrp": 2857,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 155,
+    "ratings_average": 3.6,
+    "ratings_count": 4475,
+    "is_featured": false,
+    "brand": "Himalaya",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Revlon Nail Enamel"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "himalaya",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Lakme Nail Enamel",
+    "description": "Lakme Nail Enamel by Dove. High quality, great value. Made for Indian consumers.",
+    "price": 421,
+    "discount_price": 0,
+    "mrp": 495,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 188,
+    "ratings_average": 3.5,
+    "ratings_count": 6630,
+    "is_featured": false,
+    "brand": "Dove",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Lakme Nail Enamel"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "dove",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Colorbar Nail Enamel",
+    "description": "Colorbar Nail Enamel by Lakme. High quality, great value. Made for Indian consumers.",
+    "price": 4055,
+    "discount_price": 2757,
+    "mrp": 5190,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 129,
+    "ratings_average": 4.1,
+    "ratings_count": 7413,
+    "is_featured": false,
+    "brand": "Lakme",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?w=400",
+        "alt": "Colorbar Nail Enamel"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "lakme",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Eyeliner by Lakme",
+    "description": "Eyeliner by Lakme by Maybelline. High quality, great value. Made for Indian consumers.",
+    "price": 3026,
+    "discount_price": 1997,
+    "mrp": 3864,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 73,
+    "ratings_average": 4.2,
+    "ratings_count": 6149,
+    "is_featured": false,
+    "brand": "Maybelline",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?w=400",
+        "alt": "Eyeliner by Lakme"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "maybelline",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Maybelline Eyeliner",
+    "description": "Maybelline Eyeliner by LOreal. High quality, great value. Made for Indian consumers.",
+    "price": 1630,
+    "discount_price": 0,
+    "mrp": 1802,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 115,
+    "ratings_average": 4.1,
+    "ratings_count": 8127,
+    "is_featured": false,
+    "brand": "LOreal",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?w=400",
+        "alt": "Maybelline Eyeliner"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "loreal",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Colorbar Eyeliner",
+    "description": "Colorbar Eyeliner by Biotique. High quality, great value. Made for Indian consumers.",
+    "price": 4753,
+    "discount_price": 3660,
+    "mrp": 6406,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 136,
+    "ratings_average": 4.7,
+    "ratings_count": 1948,
+    "is_featured": false,
+    "brand": "Biotique",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?w=400",
+        "alt": "Colorbar Eyeliner"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "biotique",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Kajal by Lakme",
+    "description": "Kajal by Lakme by Mamaearth. High quality, great value. Made for Indian consumers.",
+    "price": 1437,
+    "discount_price": 1351,
+    "mrp": 2068,
+    "category": "beauty",
+    "subcategory": "skincare",
+    "stock": 111,
+    "ratings_average": 3.7,
+    "ratings_count": 8928,
+    "is_featured": false,
+    "brand": "Mamaearth",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?w=400",
+        "alt": "Kajal by Lakme"
+      }
+    ],
+    "tags": [
+      "beauty",
+      "mamaearth",
+      "skincare",
+      "india"
+    ]
+  },
+  {
+    "name": "Tata Salt 1kg",
+    "description": "Tata Salt 1kg by Amul. High quality, great value. Made for Indian consumers.",
+    "price": 2153,
+    "discount_price": 1572,
+    "mrp": 2505,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 175,
+    "ratings_average": 4.2,
+    "ratings_count": 8593,
+    "is_featured": true,
+    "brand": "Amul",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Tata Salt 1kg"
+      }
+    ],
+    "tags": [
+      "food",
+      "amul",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Aashirvaad Atta 5kg",
+    "description": "Aashirvaad Atta 5kg by Mother Dairy. High quality, great value. Made for Indian consumers.",
+    "price": 1435,
+    "discount_price": 1134,
+    "mrp": 2098,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 117,
+    "ratings_average": 5,
+    "ratings_count": 972,
+    "is_featured": true,
+    "brand": "Mother Dairy",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4110251/pexels-photo-4110251.jpeg?w=400",
+        "alt": "Aashirvaad Atta 5kg"
+      }
+    ],
+    "tags": [
+      "food",
+      "mother dairy",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Fortune Sunflower Oil 1L",
+    "description": "Fortune Sunflower Oil 1L by Fortune. High quality, great value. Made for Indian consumers.",
+    "price": 2863,
+    "discount_price": 2348,
+    "mrp": 3710,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 97,
+    "ratings_average": 4.7,
+    "ratings_count": 6264,
+    "is_featured": true,
+    "brand": "Fortune",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Fortune Sunflower Oil 1L"
+      }
+    ],
+    "tags": [
+      "food",
+      "fortune",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Tata Tea Gold 500g",
+    "description": "Tata Tea Gold 500g by Aashirvaad. High quality, great value. Made for Indian consumers.",
+    "price": 270,
+    "discount_price": 0,
+    "mrp": 373,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 67,
+    "ratings_average": 3.5,
+    "ratings_count": 2318,
+    "is_featured": true,
+    "brand": "Aashirvaad",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?w=400",
+        "alt": "Tata Tea Gold 500g"
+      }
+    ],
+    "tags": [
+      "food",
+      "aashirvaad",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Nescafe Classic 200g",
+    "description": "Nescafe Classic 200g by Tata. High quality, great value. Made for Indian consumers.",
+    "price": 1762,
+    "discount_price": 0,
+    "mrp": 2250,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 49,
+    "ratings_average": 3.5,
+    "ratings_count": 5505,
+    "is_featured": true,
+    "brand": "Tata",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?w=400",
+        "alt": "Nescafe Classic 200g"
+      }
+    ],
+    "tags": [
+      "food",
+      "tata",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Maggi Noodles Pack",
+    "description": "Maggi Noodles Pack by Nescafe. High quality, great value. Made for Indian consumers.",
+    "price": 655,
+    "discount_price": 603,
+    "mrp": 976,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 73,
+    "ratings_average": 4.6,
+    "ratings_count": 2229,
+    "is_featured": false,
+    "brand": "Nescafe",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?w=400",
+        "alt": "Maggi Noodles Pack"
+      }
+    ],
+    "tags": [
+      "food",
+      "nescafe",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Amul Butter 500g",
+    "description": "Amul Butter 500g by Haldiram. High quality, great value. Made for Indian consumers.",
+    "price": 746,
+    "discount_price": 552,
+    "mrp": 1016,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 21,
+    "ratings_average": 4.1,
+    "ratings_count": 3893,
+    "is_featured": false,
+    "brand": "Haldiram",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/248412/pexels-photo-248412.jpeg?w=400",
+        "alt": "Amul Butter 500g"
+      }
+    ],
+    "tags": [
+      "food",
+      "haldiram",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Mother Dairy Milk 1L",
+    "description": "Mother Dairy Milk 1L by MDH. High quality, great value. Made for Indian consumers.",
+    "price": 1517,
+    "discount_price": 0,
+    "mrp": 1944,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 95,
+    "ratings_average": 3.8,
+    "ratings_count": 1435,
+    "is_featured": false,
+    "brand": "MDH",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/65882/chocolate-dark-bouquet-sweet-65882.jpeg?w=400",
+        "alt": "Mother Dairy Milk 1L"
+      }
+    ],
+    "tags": [
+      "food",
+      "mdh",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Amul Cheese Slices",
+    "description": "Amul Cheese Slices by Everest. High quality, great value. Made for Indian consumers.",
+    "price": 617,
+    "discount_price": 0,
+    "mrp": 718,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 189,
+    "ratings_average": 4.1,
+    "ratings_count": 7944,
+    "is_featured": false,
+    "brand": "Everest",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/248412/pexels-photo-248412.jpeg?w=400",
+        "alt": "Amul Cheese Slices"
+      }
+    ],
+    "tags": [
+      "food",
+      "everest",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Parle-G Biscuit",
+    "description": "Parle-G Biscuit by Dabur. High quality, great value. Made for Indian consumers.",
+    "price": 660,
+    "discount_price": 0,
+    "mrp": 798,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 17,
+    "ratings_average": 4.9,
+    "ratings_count": 3824,
+    "is_featured": false,
+    "brand": "Dabur",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/65882/chocolate-dark-bouquet-sweet-65882.jpeg?w=400",
+        "alt": "Parle-G Biscuit"
+      }
+    ],
+    "tags": [
+      "food",
+      "dabur",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Britannia Marie Gold",
+    "description": "Britannia Marie Gold by Amul. High quality, great value. Made for Indian consumers.",
+    "price": 371,
+    "discount_price": 0,
+    "mrp": 501,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 38,
+    "ratings_average": 3.9,
+    "ratings_count": 2897,
+    "is_featured": false,
+    "brand": "Amul",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?w=400",
+        "alt": "Britannia Marie Gold"
+      }
+    ],
+    "tags": [
+      "food",
+      "amul",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Monaco Salt Biscuit",
+    "description": "Monaco Salt Biscuit by Mother Dairy. High quality, great value. Made for Indian consumers.",
+    "price": 696,
+    "discount_price": 536,
+    "mrp": 1024,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 70,
+    "ratings_average": 4.2,
+    "ratings_count": 578,
+    "is_featured": false,
+    "brand": "Mother Dairy",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Monaco Salt Biscuit"
+      }
+    ],
+    "tags": [
+      "food",
+      "mother dairy",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Haldiram Aloo Bhujia",
+    "description": "Haldiram Aloo Bhujia by Fortune. High quality, great value. Made for Indian consumers.",
+    "price": 483,
+    "discount_price": 0,
+    "mrp": 617,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 189,
+    "ratings_average": 3.9,
+    "ratings_count": 9919,
+    "is_featured": false,
+    "brand": "Fortune",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?w=400",
+        "alt": "Haldiram Aloo Bhujia"
+      }
+    ],
+    "tags": [
+      "food",
+      "fortune",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Haldiram Moong Dal",
+    "description": "Haldiram Moong Dal by Aashirvaad. High quality, great value. Made for Indian consumers.",
+    "price": 62,
+    "discount_price": 59,
+    "mrp": 69,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 28,
+    "ratings_average": 4.8,
+    "ratings_count": 5365,
+    "is_featured": false,
+    "brand": "Aashirvaad",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4110251/pexels-photo-4110251.jpeg?w=400",
+        "alt": "Haldiram Moong Dal"
+      }
+    ],
+    "tags": [
+      "food",
+      "aashirvaad",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Haldiram Sev Mamra",
+    "description": "Haldiram Sev Mamra by Tata. High quality, great value. Made for Indian consumers.",
+    "price": 2359,
+    "discount_price": 1840,
+    "mrp": 2600,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 122,
+    "ratings_average": 4,
+    "ratings_count": 2953,
+    "is_featured": false,
+    "brand": "Tata",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?w=400",
+        "alt": "Haldiram Sev Mamra"
+      }
+    ],
+    "tags": [
+      "food",
+      "tata",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Kissan Tomato Ketchup",
+    "description": "Kissan Tomato Ketchup by Nescafe. High quality, great value. Made for Indian consumers.",
+    "price": 835,
+    "discount_price": 752,
+    "mrp": 1201,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 65,
+    "ratings_average": 4.7,
+    "ratings_count": 7132,
+    "is_featured": false,
+    "brand": "Nescafe",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Kissan Tomato Ketchup"
+      }
+    ],
+    "tags": [
+      "food",
+      "nescafe",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Maggi Masala",
+    "description": "Maggi Masala by Haldiram. High quality, great value. Made for Indian consumers.",
+    "price": 1394,
+    "discount_price": 1282,
+    "mrp": 1998,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 33,
+    "ratings_average": 4.1,
+    "ratings_count": 5187,
+    "is_featured": false,
+    "brand": "Haldiram",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Maggi Masala"
+      }
+    ],
+    "tags": [
+      "food",
+      "haldiram",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "MDH Garam Masala",
+    "description": "MDH Garam Masala by MDH. High quality, great value. Made for Indian consumers.",
+    "price": 811,
+    "discount_price": 0,
+    "mrp": 1201,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 40,
+    "ratings_average": 3.7,
+    "ratings_count": 7250,
+    "is_featured": false,
+    "brand": "MDH",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "MDH Garam Masala"
+      }
+    ],
+    "tags": [
+      "food",
+      "mdh",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Everest Turmeric Powder",
+    "description": "Everest Turmeric Powder by Everest. High quality, great value. Made for Indian consumers.",
+    "price": 1750,
+    "discount_price": 0,
+    "mrp": 2435,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 14,
+    "ratings_average": 4.3,
+    "ratings_count": 7499,
+    "is_featured": false,
+    "brand": "Everest",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Everest Turmeric Powder"
+      }
+    ],
+    "tags": [
+      "food",
+      "everest",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Everest Red Chilli Powder",
+    "description": "Everest Red Chilli Powder by Dabur. High quality, great value. Made for Indian consumers.",
+    "price": 1042,
+    "discount_price": 750,
+    "mrp": 1233,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 67,
+    "ratings_average": 4.4,
+    "ratings_count": 1769,
+    "is_featured": false,
+    "brand": "Dabur",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Everest Red Chilli Powder"
+      }
+    ],
+    "tags": [
+      "food",
+      "dabur",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Everest Coriander Powder",
+    "description": "Everest Coriander Powder by Amul. High quality, great value. Made for Indian consumers.",
+    "price": 571,
+    "discount_price": 0,
+    "mrp": 701,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 43,
+    "ratings_average": 4.8,
+    "ratings_count": 5726,
+    "is_featured": false,
+    "brand": "Amul",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Everest Coriander Powder"
+      }
+    ],
+    "tags": [
+      "food",
+      "amul",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Dabur Honey 500g",
+    "description": "Dabur Honey 500g by Mother Dairy. High quality, great value. Made for Indian consumers.",
+    "price": 2428,
+    "discount_price": 1821,
+    "mrp": 3461,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 6,
+    "ratings_average": 4.5,
+    "ratings_count": 2479,
+    "is_featured": false,
+    "brand": "Mother Dairy",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Dabur Honey 500g"
+      }
+    ],
+    "tags": [
+      "food",
+      "mother dairy",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Saffola Gold Oil 1L",
+    "description": "Saffola Gold Oil 1L by Fortune. High quality, great value. Made for Indian consumers.",
+    "price": 363,
+    "discount_price": 0,
+    "mrp": 497,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 47,
+    "ratings_average": 4.4,
+    "ratings_count": 5474,
+    "is_featured": false,
+    "brand": "Fortune",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6157055/pexels-photo-6157055.jpeg?w=400",
+        "alt": "Saffola Gold Oil 1L"
+      }
+    ],
+    "tags": [
+      "food",
+      "fortune",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Fortune Rice 5kg",
+    "description": "Fortune Rice 5kg by Aashirvaad. High quality, great value. Made for Indian consumers.",
+    "price": 1862,
+    "discount_price": 1229,
+    "mrp": 2594,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 120,
+    "ratings_average": 3.6,
+    "ratings_count": 91,
+    "is_featured": false,
+    "brand": "Aashirvaad",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4110251/pexels-photo-4110251.jpeg?w=400",
+        "alt": "Fortune Rice 5kg"
+      }
+    ],
+    "tags": [
+      "food",
+      "aashirvaad",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Daawat Basmati Rice 5kg",
+    "description": "Daawat Basmati Rice 5kg by Tata. High quality, great value. Made for Indian consumers.",
+    "price": 1345,
+    "discount_price": 915,
+    "mrp": 1938,
+    "category": "food",
+    "subcategory": "grocery",
+    "stock": 41,
+    "ratings_average": 4.1,
+    "ratings_count": 4145,
+    "is_featured": false,
+    "brand": "Tata",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4110251/pexels-photo-4110251.jpeg?w=400",
+        "alt": "Daawat Basmati Rice 5kg"
+      }
+    ],
+    "tags": [
+      "food",
+      "tata",
+      "grocery",
+      "india"
+    ]
+  },
+  {
+    "name": "Office Desk Organizer",
+    "description": "Office Desk Organizer by Amazon Basics. High quality, great value. Made for Indian consumers.",
+    "price": 2100,
+    "discount_price": 0,
+    "mrp": 2341,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 54,
+    "ratings_average": 4.1,
+    "ratings_count": 5053,
+    "is_featured": true,
+    "brand": "Amazon Basics",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6863177/pexels-photo-6863177.jpeg?w=400",
+        "alt": "Office Desk Organizer"
+      }
+    ],
+    "tags": [
+      "other",
+      "amazon basics",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Wall Shelf",
+    "description": "Wall Shelf by Generic. High quality, great value. Made for Indian consumers.",
+    "price": 8760,
+    "discount_price": 6307,
+    "mrp": 10771,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 48,
+    "ratings_average": 4,
+    "ratings_count": 5153,
+    "is_featured": true,
+    "brand": "Generic",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4506249/pexels-photo-4506249.jpeg?w=400",
+        "alt": "Wall Shelf"
+      }
+    ],
+    "tags": [
+      "other",
+      "generic",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Book Rack",
+    "description": "Book Rack by Vega. High quality, great value. Made for Indian consumers.",
+    "price": 630,
+    "discount_price": 0,
+    "mrp": 933,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 151,
+    "ratings_average": 3.6,
+    "ratings_count": 7677,
+    "is_featured": true,
+    "brand": "Vega",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/5412270/pexels-photo-5412270.jpeg?w=400",
+        "alt": "Book Rack"
+      }
+    ],
+    "tags": [
+      "other",
+      "vega",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Pen Stand",
+    "description": "Pen Stand by Bombay. High quality, great value. Made for Indian consumers.",
+    "price": 7640,
+    "discount_price": 6494,
+    "mrp": 10834,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 65,
+    "ratings_average": 4.7,
+    "ratings_count": 7771,
+    "is_featured": true,
+    "brand": "Bombay",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/318613/pexels-photo-318613.jpeg?w=400",
+        "alt": "Pen Stand"
+      }
+    ],
+    "tags": [
+      "other",
+      "bombay",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Sticky Notes Pack",
+    "description": "Sticky Notes Pack by Ustraa. High quality, great value. Made for Indian consumers.",
+    "price": 2347,
+    "discount_price": 0,
+    "mrp": 2867,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 105,
+    "ratings_average": 4.8,
+    "ratings_count": 2427,
+    "is_featured": true,
+    "brand": "Ustraa",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4506249/pexels-photo-4506249.jpeg?w=400",
+        "alt": "Sticky Notes Pack"
+      }
+    ],
+    "tags": [
+      "other",
+      "ustraa",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Highlighter Set",
+    "description": "Highlighter Set by Prestige. High quality, great value. Made for Indian consumers.",
+    "price": 7462,
+    "discount_price": 0,
+    "mrp": 10643,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 204,
+    "ratings_average": 4.2,
+    "ratings_count": 7233,
+    "is_featured": false,
+    "brand": "Prestige",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4506249/pexels-photo-4506249.jpeg?w=400",
+        "alt": "Highlighter Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "prestige",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Gel Pen Set",
+    "description": "Gel Pen Set by Dettol. High quality, great value. Made for Indian consumers.",
+    "price": 6494,
+    "discount_price": 0,
+    "mrp": 7206,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 42,
+    "ratings_average": 4.2,
+    "ratings_count": 6810,
+    "is_featured": false,
+    "brand": "Dettol",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/318613/pexels-photo-318613.jpeg?w=400",
+        "alt": "Gel Pen Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "dettol",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Ball Pen Set",
+    "description": "Ball Pen Set by Savlon. High quality, great value. Made for Indian consumers.",
+    "price": 1544,
+    "discount_price": 0,
+    "mrp": 2059,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 8,
+    "ratings_average": 3.7,
+    "ratings_count": 1125,
+    "is_featured": false,
+    "brand": "Savlon",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/318613/pexels-photo-318613.jpeg?w=400",
+        "alt": "Ball Pen Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "savlon",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Fountain Pen",
+    "description": "Fountain Pen by Cello. High quality, great value. Made for Indian consumers.",
+    "price": 2716,
+    "discount_price": 2444,
+    "mrp": 3083,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 58,
+    "ratings_average": 4.7,
+    "ratings_count": 9930,
+    "is_featured": false,
+    "brand": "Cello",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/318613/pexels-photo-318613.jpeg?w=400",
+        "alt": "Fountain Pen"
+      }
+    ],
+    "tags": [
+      "other",
+      "cello",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Notebook Set",
+    "description": "Notebook Set by Camlin. High quality, great value. Made for Indian consumers.",
+    "price": 1006,
+    "discount_price": 946,
+    "mrp": 1312,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 160,
+    "ratings_average": 3.5,
+    "ratings_count": 9291,
+    "is_featured": false,
+    "brand": "Camlin",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/5412270/pexels-photo-5412270.jpeg?w=400",
+        "alt": "Notebook Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "camlin",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Diary 2026",
+    "description": "Diary 2026 by Amazon Basics. High quality, great value. Made for Indian consumers.",
+    "price": 4920,
+    "discount_price": 3395,
+    "mrp": 7226,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 15,
+    "ratings_average": 4.6,
+    "ratings_count": 9313,
+    "is_featured": false,
+    "brand": "Amazon Basics",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/5412270/pexels-photo-5412270.jpeg?w=400",
+        "alt": "Diary 2026"
+      }
+    ],
+    "tags": [
+      "other",
+      "amazon basics",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Planner 2026",
+    "description": "Planner 2026 by Generic. High quality, great value. Made for Indian consumers.",
+    "price": 8477,
+    "discount_price": 0,
+    "mrp": 10215,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 62,
+    "ratings_average": 3.9,
+    "ratings_count": 121,
+    "is_featured": false,
+    "brand": "Generic",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/5412270/pexels-photo-5412270.jpeg?w=400",
+        "alt": "Planner 2026"
+      }
+    ],
+    "tags": [
+      "other",
+      "generic",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Drawing Book",
+    "description": "Drawing Book by Vega. High quality, great value. Made for Indian consumers.",
+    "price": 9548,
+    "discount_price": 0,
+    "mrp": 13187,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 203,
+    "ratings_average": 3.6,
+    "ratings_count": 5628,
+    "is_featured": false,
+    "brand": "Vega",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/5412270/pexels-photo-5412270.jpeg?w=400",
+        "alt": "Drawing Book"
+      }
+    ],
+    "tags": [
+      "other",
+      "vega",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Sketch Pen Set",
+    "description": "Sketch Pen Set by Bombay. High quality, great value. Made for Indian consumers.",
+    "price": 1629,
+    "discount_price": 0,
+    "mrp": 2063,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 136,
+    "ratings_average": 4.4,
+    "ratings_count": 3456,
+    "is_featured": false,
+    "brand": "Bombay",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/318613/pexels-photo-318613.jpeg?w=400",
+        "alt": "Sketch Pen Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "bombay",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Crayon Set",
+    "description": "Crayon Set by Ustraa. High quality, great value. Made for Indian consumers.",
+    "price": 7035,
+    "discount_price": 5698,
+    "mrp": 8547,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 29,
+    "ratings_average": 3.8,
+    "ratings_count": 9274,
+    "is_featured": false,
+    "brand": "Ustraa",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4506249/pexels-photo-4506249.jpeg?w=400",
+        "alt": "Crayon Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "ustraa",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Watercolor Set",
+    "description": "Watercolor Set by Prestige. High quality, great value. Made for Indian consumers.",
+    "price": 8018,
+    "discount_price": 5773,
+    "mrp": 10876,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 11,
+    "ratings_average": 4.3,
+    "ratings_count": 8258,
+    "is_featured": false,
+    "brand": "Prestige",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/318613/pexels-photo-318613.jpeg?w=400",
+        "alt": "Watercolor Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "prestige",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Acrylic Paint Set",
+    "description": "Acrylic Paint Set by Dettol. High quality, great value. Made for Indian consumers.",
+    "price": 9040,
+    "discount_price": 0,
+    "mrp": 10945,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 34,
+    "ratings_average": 3.8,
+    "ratings_count": 3034,
+    "is_featured": false,
+    "brand": "Dettol",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4506249/pexels-photo-4506249.jpeg?w=400",
+        "alt": "Acrylic Paint Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "dettol",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Canvas Board",
+    "description": "Canvas Board by Savlon. High quality, great value. Made for Indian consumers.",
+    "price": 4319,
+    "discount_price": 2851,
+    "mrp": 5199,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 73,
+    "ratings_average": 4.3,
+    "ratings_count": 6574,
+    "is_featured": false,
+    "brand": "Savlon",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4506249/pexels-photo-4506249.jpeg?w=400",
+        "alt": "Canvas Board"
+      }
+    ],
+    "tags": [
+      "other",
+      "savlon",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Easel Stand",
+    "description": "Easel Stand by Cello. High quality, great value. Made for Indian consumers.",
+    "price": 9423,
+    "discount_price": 7633,
+    "mrp": 11970,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 202,
+    "ratings_average": 4.2,
+    "ratings_count": 7153,
+    "is_featured": false,
+    "brand": "Cello",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6863177/pexels-photo-6863177.jpeg?w=400",
+        "alt": "Easel Stand"
+      }
+    ],
+    "tags": [
+      "other",
+      "cello",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Paint Brush Set",
+    "description": "Paint Brush Set by Camlin. High quality, great value. Made for Indian consumers.",
+    "price": 4813,
+    "discount_price": 3513,
+    "mrp": 5564,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 20,
+    "ratings_average": 3.7,
+    "ratings_count": 1698,
+    "is_featured": false,
+    "brand": "Camlin",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/318613/pexels-photo-318613.jpeg?w=400",
+        "alt": "Paint Brush Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "camlin",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Palette",
+    "description": "Palette by Amazon Basics. High quality, great value. Made for Indian consumers.",
+    "price": 2583,
+    "discount_price": 1911,
+    "mrp": 3034,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 22,
+    "ratings_average": 4.4,
+    "ratings_count": 1592,
+    "is_featured": false,
+    "brand": "Amazon Basics",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4506249/pexels-photo-4506249.jpeg?w=400",
+        "alt": "Palette"
+      }
+    ],
+    "tags": [
+      "other",
+      "amazon basics",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Clay Set",
+    "description": "Clay Set by Generic. High quality, great value. Made for Indian consumers.",
+    "price": 2539,
+    "discount_price": 0,
+    "mrp": 3622,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 87,
+    "ratings_average": 3.5,
+    "ratings_count": 232,
+    "is_featured": false,
+    "brand": "Generic",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/4506249/pexels-photo-4506249.jpeg?w=400",
+        "alt": "Clay Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "generic",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Craft Scissors",
+    "description": "Craft Scissors by Vega. High quality, great value. Made for Indian consumers.",
+    "price": 6012,
+    "discount_price": 0,
+    "mrp": 8300,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 200,
+    "ratings_average": 4.8,
+    "ratings_count": 7583,
+    "is_featured": false,
+    "brand": "Vega",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6863177/pexels-photo-6863177.jpeg?w=400",
+        "alt": "Craft Scissors"
+      }
+    ],
+    "tags": [
+      "other",
+      "vega",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Glue Stick",
+    "description": "Glue Stick by Bombay. High quality, great value. Made for Indian consumers.",
+    "price": 2827,
+    "discount_price": 2686,
+    "mrp": 3395,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 20,
+    "ratings_average": 4.5,
+    "ratings_count": 3812,
+    "is_featured": false,
+    "brand": "Bombay",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6863177/pexels-photo-6863177.jpeg?w=400",
+        "alt": "Glue Stick"
+      }
+    ],
+    "tags": [
+      "other",
+      "bombay",
+      "general",
+      "india"
+    ]
+  },
+  {
+    "name": "Tape Set",
+    "description": "Tape Set by Ustraa. High quality, great value. Made for Indian consumers.",
+    "price": 5802,
+    "discount_price": 5280,
+    "mrp": 8492,
+    "category": "other",
+    "subcategory": "general",
+    "stock": 125,
+    "ratings_average": 3.7,
+    "ratings_count": 2320,
+    "is_featured": false,
+    "brand": "Ustraa",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6863177/pexels-photo-6863177.jpeg?w=400",
+        "alt": "Tape Set"
+      }
+    ],
+    "tags": [
+      "other",
+      "ustraa",
+      "general",
+      "india"
+    ]
+  }
+]
